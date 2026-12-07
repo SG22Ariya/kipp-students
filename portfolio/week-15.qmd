@@ -1,25 +1,95 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Mengintegrasikan person-centered communication, negosiasi, aksi, hubungan, dan AI judgment."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Capstone Performance Portfolio
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Pernyataan ruang lingkup
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+Capstone ini menyatukan simulasi Week 09–14 tentang tim mahasiswa yang menyiapkan notebook analisis data. Seluruh dialog, kesepakatan, feedback, dan hasil yang ditulis sebagai contoh adalah **simulasi**, bukan rekaman/transkrip atau bukti kinerja nyata. Untuk penilaian autentik, bagian evidence aktual harus diganti dengan artefak yang benar-benar diperoleh.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Person/character/state map
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Character/peran | Objective | State awal → state yang diinginkan |
+|---|---|---|---|
+| Rani | Analis data | Analisis valid dan dapat diulang | Data tidak seragam → pipeline terdokumentasi |
+| Bima | Penulis laporan | Hasil dapat dijelaskan | Sulit melacak output → ringkasan dan definisi jelas |
+| Sinta | Koordinator | Progres terpantau | Tugas belum eksplisit → owner dan milestone jelas |
+| Pembimbing | Pemberi arahan | Integritas akademik | Belum melihat kontrol → metode dan sumber terdokumentasi |
+
+## 3. Performance plan
+
+1. Tracking: dengarkan kebutuhan dan hambatan setiap person.
+2. Analysis: pisahkan fakta, asumsi, kepentingan, dan authority.
+3. Imaging: tawarkan beberapa opsi yang sesuai dengan kapasitas tim.
+4. Decision: catat kesepakatan, dissent, owner, dan tenggat.
+5. Action: jalankan milestone, kumpulkan bukti, dan lakukan review.
+
+Ukuran keberhasilan: notebook dapat dijalankan ulang oleh anggota lain; sumber dan transformasi data terlacak; hasil dijelaskan dengan batas interpretasi; dan persetujuan yang diperlukan telah diperoleh.
+
+## 4. Simulasi decisive adaptation
+
+**Situasi:** Bima menyatakan instruksi notebook masih terlalu teknis. Respons awal yang kurang tepat adalah meminta Bima membaca kode lebih teliti. Adaptasi yang lebih person-centered adalah menanyakan bagian yang membingungkan, meminta Bima mencoba mengikuti instruksi tanpa bantuan, lalu mengubah dokumentasi berdasarkan titik kegagalan yang diamati.
+
+Adaptasi ini mengubah komunikasi dari menyalahkan pengguna menjadi menguji kualitas instruksi. Dalam pelaksanaan nyata, catat ucapan atau observasi aktual dengan persetujuan pihak terkait.
+
+## 5. Agreement dan action plan
+
+| Hasil | Owner | Bukti yang harus dikumpulkan |
+|---|---|---|
+| Dataset baseline dan manifest | Rani | Sumber, versi, skema, izin |
+| Notebook dan README | Rani | Commit, instruksi, dependensi |
+| Review keterbacaan | Bima | Catatan review dan revisi |
+| Uji silang | Bima + anggota lain | Log eksekusi dari awal |
+| Koordinasi dan eskalasi | Sinta | Notulen dan keputusan pembimbing |
+
+## 6. Observer feedback dan relationship outcome
+
+**Template feedback observer (belum diisi):**
+- Apakah pembicara merangkum kebutuhan sebelum menawarkan solusi?
+- Apakah semua person mendapat kesempatan bicara?
+- Apakah fakta dibedakan dari asumsi?
+- Apakah dissent dicatat secara adil?
+- Apakah agreement menyebut owner, tenggat, dan bukti?
+
+**Relationship outcome simulasi:** kepercayaan dijaga melalui transparansi batas kemampuan, pencatatan keputusan, dan tidak menyalahkan anggota ketika instruksi gagal dipahami. Klaim tentang perubahan kepercayaan harus didukung feedback nyata, bukan asumsi penulis.
+
+## 7. Specific disagreement dan penanganan
+
+Jika analis menginginkan eksplorasi variabel tambahan sedangkan koordinator ingin membatasi ruang lingkup, keputusan sementara adalah menyelesaikan baseline lebih dahulu dan menaruh variabel tambahan pada backlog. Jika perbedaan menyangkut izin data atau etika, tidak ada kompromi yang menggantikan persetujuan pihak berwenang.
+
+## 8. AI critique dan human judgment
+
+AI dapat mengkritisi kejelasan README, konsistensi istilah, dan kelengkapan checklist. AI tidak memverifikasi dataset, tidak mengesahkan metodologi, dan tidak menggantikan pembimbing. Setiap saran harus diperiksa manusia dan tidak boleh memasukkan data sensitif.
+
+## 9. Reflection
+
+Kinerja komunikasi yang terintegrasi terlihat ketika solusi berangkat dari kebutuhan person, mempertimbangkan perbedaan authority, menghasilkan kesepakatan yang dapat diuji, dan menjaga hubungan. Adaptasi yang menentukan bukan selalu menemukan kalimat paling persuasif, melainkan mengubah pendekatan ketika evidence menunjukkan bahwa pendekatan awal tidak membantu.
+
+## 10. Evidence audit sebelum pengumpulan
+
+- [ ] Ganti label simulasi dengan bukti nyata hanya setelah kegiatan benar-benar dilakukan.
+- [ ] Tambahkan tanggal, konteks, dan peran peserta sesuai fakta.
+- [ ] Lampirkan transcript/rekaman hanya dengan persetujuan yang sesuai.
+- [ ] Tambahkan observer feedback asli.
+- [ ] Sertakan commit, notebook, README, dan log pengujian yang benar-benar ada.
+- [ ] Hapus atau anonimisasi data pribadi dan informasi terbatas.
+- [ ] Pastikan setiap klaim outcome didukung evidence.
+
+## 11. Penilaian diri
+
+**Self-score:** belum ditetapkan. Penilaian sebaiknya diberikan setelah evidence autentik tersedia dan dibandingkan dengan rubrik pengajar. **Assessor score:** diisi oleh assessor, bukan diperkirakan oleh penulis.

@@ -1,25 +1,68 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
-categories: [TAIDA, Action]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Mengubah keinginan menjadi kesepakatan yang feasible, memiliki owner, tenggat, dan bukti tindakan."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Action & Agreement Challenge
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Konteks dan batas simulasi
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+Kasus berlanjut dari Week 09: tim mahasiswa ingin menyiapkan notebook analisis yang dapat dijalankan ulang. Ini adalah **simulasi**, bukan bukti bahwa rapat atau tindakan tersebut benar-benar terjadi.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Desire–action gap dan barrier map
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Desire | Barrier | Pengaruh/authority |
+|---|---|---|---|
+| Rani (analis) | Dataset bersih dan notebook stabil | Format sumber berbeda; waktu terbatas | Dapat memvalidasi data dan notebook |
+| Bima (penulis) | Hasil mudah dijelaskan | Belum memahami struktur kode | Dapat memeriksa narasi dan tabel |
+| Sinta (koordinator) | Progres sesuai jadwal | Jadwal anggota berbeda | Dapat mengatur prioritas tim |
+| Dosen pembimbing | Metode dapat dipertanggungjawabkan | Belum melihat rancangan kontrol | Memberi arahan dan persetujuan akademik |
+
+Kesenjangan utama bukan kurangnya keinginan, melainkan ketidakjelasan urutan kerja, waktu, dan definisi selesai.
+
+## 3. Options dan trade-off
+
+| Opsi | Keuntungan | Trade-off |
+|---|---|---|
+| A. Menyelesaikan seluruh analisis sekaligus | Cakupan luas | Risiko terlambat dan sulit diuji |
+| B. Membuat minimum reproducible notebook terlebih dahulu | Cepat diuji anggota lain | Analisis lanjutan ditunda |
+| C. Membagi notebook menjadi beberapa bagian paralel | Pekerjaan dapat berjalan bersamaan | Integrasi dan konsistensi lebih rumit |
+
+**Pilihan simulasi:** opsi B. Tim memprioritaskan satu alur kecil yang dapat dijalankan dari awal hingga akhir, kemudian memperluas analisis setelah validasi.
+
+## 4. Agreement
+
+| Komitmen | Owner | Tenggat simulasi | Bukti penyelesaian |
+|---|---|---|---|
+| Menetapkan dataset dan mencatat sumber/versi | Rani | Hari 2 | File manifest dan pemeriksaan skema |
+| Menambahkan instruksi setup dan urutan eksekusi | Rani | Hari 4 | Notebook dengan instruksi |
+| Meninjau keterbacaan output dan narasi | Bima | Hari 5 | Catatan review |
+| Menguji notebook pada lingkungan anggota lain | Bima | Hari 6 | Checklist hasil uji |
+| Mengirim ringkasan progres untuk arahan | Sinta | Hari 7 | Ringkasan dan pertanyaan kepada pembimbing |
+
+Agreement dinilai eksplisit karena menyebut tindakan, owner, tenggat, dan bukti. Tenggat merupakan contoh perencanaan simulatif dan harus disesuaikan dengan kalender proyek nyata.
+
+## 5. Action evidence dan review
+
+Belum ada action evidence aktual dalam simulasi tertulis ini. Bukti yang harus dikumpulkan ketika diterapkan: commit Git, manifest dataset, notebook yang telah diuji, catatan review, dan ringkasan keputusan. Review dilakukan setelah setiap milestone untuk memeriksa hambatan dan memperbarui tenggat.
+
+## 6. Jika kesepakatan tidak tercapai
+
+Jika anggota tidak menyetujui tenggat, fasilitator meminta alasan dan kapasitas yang tersedia, lalu menawarkan pengurangan ruang lingkup atau pertukaran tugas. Jika isu menyangkut izin penggunaan dataset, keputusan ditunda sampai otoritas yang tepat memberi persetujuan.
+
+## 7. Refleksi
+
+Kesepakatan yang baik bukan pernyataan “akan dikerjakan”, melainkan komitmen yang dapat diamati. Kejelasan authority juga penting: tim tidak boleh menganggap dirinya berwenang menyetujui penggunaan data yang memerlukan izin pihak lain.

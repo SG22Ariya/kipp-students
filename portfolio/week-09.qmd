@@ -1,25 +1,68 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
-categories: [TAIDA, Desire]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Membangun desired state bersama anggota tim dan menghubungkannya dengan solusi yang bernilai."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Desire-State Communication
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Konteks dan batas simulasi
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+**Studi kasus simulasi berkelanjutan:** tim mahasiswa sedang menyiapkan notebook analisis data untuk proyek penelitian kampus. Tim terdiri dari koordinator proyek, analis data, penulis laporan, dan penghubung dosen. Dataset yang akan digunakan belum tertata dan anggota memiliki tingkat pengalaman teknis berbeda. Seluruh percakapan, nama peran, dan hasil di bawah ini merupakan **simulasi pembelajaran**, bukan klaim wawancara atau pengalaman nyata.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Person dan current state
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Peran dan kebutuhan | Current state |
+|---|---|---|
+| Rani | Analis data; membutuhkan data yang konsisten | Menghabiskan waktu mencari versi dataset dan memperbaiki format |
+| Bima | Penulis laporan; membutuhkan hasil yang dapat dijelaskan | Sulit melacak asal angka dan perubahan analisis |
+| Sinta | Koordinator; membutuhkan progres yang dapat dipantau | Belum memiliki pembagian tugas dan tenggat yang disepakati |
+| Dosen pembimbing | Pemberi arahan; membutuhkan hasil yang dapat dipertanggungjawabkan | Belum menerima gambaran alur analisis dan kontrol kualitas |
+
+## 3. Desired state yang disepakati
+
+Dalam dua minggu, tim memiliki satu folder sumber data yang disepakati, notebook dengan instruksi menjalankan yang jelas, catatan perubahan, serta hasil analisis awal yang dapat direproduksi oleh minimal satu anggota selain pembuat notebook. Ukuran keberhasilan bukan sekadar notebook berhasil dijalankan, melainkan prosesnya dapat ditelusuri dan dipahami.
+
+## 4. Feature–benefit–value–outcome chain
+
+| Feature solusi | Benefit langsung | Value bagi person | Outcome yang diharapkan |
+|---|---|---|---|
+| Satu folder dataset dengan penamaan versi | Mengurangi kebingungan file | Rani dapat fokus pada analisis | Dataset yang dipakai konsisten |
+| Notebook dengan bagian setup dan instruksi | Langkah kerja lebih mudah diikuti | Bima dapat memahami sumber hasil | Analisis lebih mudah direproduksi |
+| Log perubahan dan pembagian tugas | Progres terlihat | Sinta dapat mengoordinasikan pekerjaan | Risiko pekerjaan terlewat menurun |
+
+## 5. Risiko, evidence threshold, dan respons
+
+| Risiko | Evidence minimum sebelum menyimpulkan | Respons |
+|---|---|---|
+| Dataset ternyata berbeda skema | Pemeriksaan kolom, tipe data, jumlah baris, dan sumber file | Hentikan penggabungan; dokumentasikan perbedaan |
+| Anggota tidak dapat menjalankan notebook | Uji oleh anggota lain pada lingkungan bersih | Tambahkan instruksi dan dependensi |
+| Tenggat terlalu ketat | Estimasi tugas dari setiap owner | Kurangi ruang lingkup analisis, bukan kontrol kualitas |
+
+Evidence threshold: klaim bahwa notebook dapat direproduksi hanya dibuat setelah anggota kedua berhasil menjalankan seluruh langkah dan mencatat versi data serta dependensi. Satu kali eksekusi oleh pembuat notebook belum cukup.
+
+## 6. Adaptasi komunikasi
+
+Fasilitator memulai dengan pertanyaan terbuka: “Bagian proses mana yang paling menyita waktu dan seperti apa kondisi kerja yang akan membantu?” Setelah kebutuhan tiap person dirangkum, fasilitator menguji pemahaman dengan meminta anggota mengoreksi ringkasan tersebut. Jika kebutuhan berbeda, desired state disesuaikan tanpa memaksakan satu solusi teknis.
+
+## 7. Refleksi
+
+Pelajaran utama adalah memulai dari keadaan dan nilai yang diinginkan person, bukan langsung menjual fitur. Solusi baru kredibel ketika manfaatnya dapat ditautkan pada kebutuhan dan outcome yang dapat diuji.
+
+## 8. Evidence dan tindak lanjut
+
+- **Evidence simulasi:** peta person, tabel current–desired state, rantai feature–benefit–value–outcome, dan matriks risiko.
+- **Belum tersedia:** rekaman percakapan nyata, file dataset, dan hasil uji notebook.
+- **Tindak lanjut:** validasi kebutuhan dengan anggota tim sebenarnya; catat tanggal, peserta, persetujuan penggunaan kutipan, serta perubahan hasil.
