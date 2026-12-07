@@ -1,25 +1,81 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
-categories: [Community, Deliberation]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Memfasilitasi komunikasi komunitas melalui framing, deliberation, safeguard, dan collective action."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Community Communication Challenge
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Konteks komunitas dan batas simulasi
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+Komunitas dalam studi kasus adalah kelompok mahasiswa yang mengerjakan proyek analisis data bersama. Isu bersama: bagaimana membuat notebook mudah digunakan anggota dengan kemampuan teknis berbeda tanpa mengorbankan kualitas dan keamanan data. Semua proses deliberasi di bawah adalah simulasi.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Community person map
 
-{{< include ../includes/evidence-template.md >}}
+| Kelompok/person | Kepentingan | Potensi power | Kebutuhan komunikasi |
+|---|---|---|---|
+| Anggota teknis | Akurasi dan fleksibilitas | Pengetahuan teknis | Ruang menjelaskan batas teknis |
+| Anggota nonteknis | Instruksi yang mudah | Pengalaman pengguna | Bahasa sederhana dan demonstrasi |
+| Koordinator | Kemajuan dan pembagian kerja | Pengaturan agenda | Keputusan dan pemilik tugas |
+| Pembimbing/pemilik data | Etika dan validitas | Otoritas persetujuan | Dokumentasi dan eskalasi |
+
+## 3. Fact, story, value, position
+
+- **Fact yang perlu diverifikasi:** versi dataset, struktur kolom, dependensi, dan hasil uji eksekusi.
+- **Story/persepsi:** “Notebook terlalu rumit” atau “anggota lain tidak membaca instruksi”. Pernyataan ini adalah interpretasi, bukan fakta yang telah dibuktikan.
+- **Value:** aksesibilitas, akurasi, transparansi, dan tanggung jawab.
+- **Position:** sebagian anggota meminta panduan sederhana; anggota teknis menginginkan dokumentasi rinci.
+
+Fasilitator tidak menyamakan pengalaman satu anggota dengan pengalaman seluruh komunitas.
+
+## 4. Tiga framing isu
+
+1. **Framing efisiensi:** bagaimana mengurangi waktu persiapan sebelum analisis?
+2. **Framing inklusi:** bagaimana anggota dengan kemampuan berbeda dapat berkontribusi?
+3. **Framing integritas:** bagaimana memastikan hasil tetap valid dan sumber data terlacak?
+
+Ketiga frame membuka sudut pandang berbeda. Frame integritas menjadi batas minimum yang tidak boleh dikorbankan.
+
+## 5. Lima opsi deliberasi
+
+1. Menyediakan README langkah demi langkah.
+2. Menambahkan bagian instalasi dan pemeriksaan dependensi.
+3. Membuat contoh output dan glosarium variabel.
+4. Mengadakan sesi uji silang berpasangan.
+5. Membuat checklist validasi dan prosedur pelaporan error.
+
+Kombinasi yang dipilih dalam simulasi: opsi 1, 2, 4, dan 5; glosarium dari opsi 3 ditambahkan untuk istilah yang paling sering muncul.
+
+## 6. Deliberation evidence dan safeguard
+
+Urutan deliberasi: setiap anggota menyampaikan masalah; fasilitator mengelompokkan fakta dan asumsi; anggota menilai opsi berdasarkan aksesibilitas, akurasi, dan beban; keputusan dicatat bersama dissent. Untuk penerapan nyata, bukti deliberasi berupa agenda, notulen, daftar hadir, keputusan, serta persetujuan penggunaan kutipan.
+
+Safeguard:
+- Jangan mengunggah data pribadi atau data terbatas ke repositori publik.
+- Sediakan kanal untuk menyampaikan keberatan tanpa tekanan.
+- Pastikan anggota nonteknis mendapat kesempatan yang setara.
+- Minta persetujuan pihak berwenang sebelum membagikan dataset.
+
+## 7. Collective action dan review plan
+
+| Aksi | Owner | Indikator | Waktu review |
+|---|---|---|---|
+| Menulis README | Rani | Langkah dapat diikuti anggota lain | Setelah draft |
+| Uji silang | Bima dan satu anggota lain | Notebook berjalan dari awal | Setelah pengujian |
+| Catat isu dan keputusan | Sinta | Log isu dan status tindak lanjut | Rapat mingguan |
+
+## 8. Refleksi
+
+Komunikasi komunitas bukan mencari suara terbanyak semata. Proses yang baik membuat perbedaan terlihat, memberi ruang pada pihak dengan power lebih kecil, dan menghasilkan aksi kolektif yang aman serta dapat ditinjau.

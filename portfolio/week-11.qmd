@@ -1,25 +1,70 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Memetakan stakeholder, kepentingan, pilihan, trade-off, dan kesepakatan lintas person."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Multi-Person Negotiation Challenge
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Konteks dan batas simulasi
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Tim proyek perlu menyepakati standar notebook dan batas penggunaan dataset. Simulasi ini menggambarkan negosiasi empat pihak dengan kebutuhan dan authority berbeda; tidak mewakili pertemuan nyata.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Stakeholder person map dan multi-state TAIDA
 
-{{< include ../includes/evidence-template.md >}}
+| Stakeholder | Objective | Constraint | Authority | State yang diinginkan |
+|---|---|---|---|---|
+| Rani, analis | Analisis valid dan efisien | Waktu dan kualitas data | Teknis pada pipeline | Dataset tervalidasi |
+| Bima, penulis | Hasil dapat dijelaskan | Pengalaman coding terbatas | Narasi laporan | Output konsisten dan terbaca |
+| Sinta, koordinator | Proyek selesai tepat waktu | Jadwal tim | Koordinasi prioritas | Tugas dan risiko transparan |
+| Dosen pembimbing | Integritas akademik | Aturan dan etika penelitian | Arahan/persetujuan akademik | Metode dan sumber data jelas |
+
+TAIDA digunakan sebagai siklus: **Tracking** kebutuhan dan perubahan; **Analysis** kepentingan serta batas; **Imaging** opsi hasil; **Decision** memilih kesepakatan; **Action** menjalankan dan meninjau.
+
+## 3. Position–interest analysis
+
+| Position (permintaan) | Interest (alasan di baliknya) |
+|---|---|
+| Rani meminta satu format data baku | Menghindari kesalahan pemrosesan |
+| Bima meminta tabel output sederhana | Memudahkan interpretasi dan penulisan |
+| Sinta meminta tenggat tetap | Menjaga koordinasi dan akuntabilitas |
+| Dosen meminta dokumentasi sumber | Menjaga keterlacakan dan integritas |
+
+Common ground: semua pihak membutuhkan hasil yang dapat dipercaya, dipahami, dan diselesaikan secara realistis.
+
+## 4. Opsi negosiasi
+
+1. Menggunakan satu dataset terverifikasi sebagai baseline.
+2. Memisahkan proses pembersihan data dari analisis utama.
+3. Menyediakan tabel ringkasan dengan definisi variabel.
+4. Menyimpan detail teknis dalam lampiran notebook.
+5. Melakukan review singkat pada setiap milestone.
+6. Menunda variabel yang belum memiliki sumber atau definisi jelas.
+
+Opsi dipilih berdasarkan validitas, beban kerja, keterbacaan, dan kewenangan—bukan semata-mata siapa yang paling dominan.
+
+## 5. Trade-off dan kesepakatan/dissent
+
+**Kesepakatan simulasi:** gunakan dataset baseline yang disetujui, dokumentasikan transformasi, sediakan output ringkas untuk laporan, dan lakukan uji reproduksibilitas oleh anggota kedua.
+
+**Dissent yang perlu dicatat:** analis mungkin menginginkan eksplorasi variabel lebih luas, sedangkan koordinator memprioritaskan ruang lingkup minimum. Dissent tidak dihapus; variabel tambahan masuk backlog dan hanya dikerjakan setelah baseline lolos pemeriksaan.
+
+## 6. Relationship review dan safeguard
+
+Fasilitator memberi kesempatan bicara secara bergiliran, merangkum pandangan sebelum menawarkan opsi, dan memeriksa apakah anggota merasa keberatannya tercatat. Keputusan teknis tidak menggantikan persetujuan akademik atau izin pemilik data. Jika ada ketidaksepakatan yang menyangkut etika atau legalitas data, pekerjaan terkait dihentikan sementara.
+
+## 7. Refleksi
+
+Negosiasi multi-person menuntut pemisahan posisi dari kepentingan. Kesepakatan yang sehat dapat memuat dissent, selama batas keputusan, penanggung jawab, dan mekanisme peninjauan dibuat jelas.

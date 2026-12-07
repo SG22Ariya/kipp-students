@@ -1,25 +1,70 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Menyampaikan core meaning kepada publik secara sederhana, akurat, kontekstual, dan bertanggung jawab."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# Public Contribution Challenge
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Public character, target, dan objective
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Karakter publik:** mahasiswa yang membagikan pembelajaran tentang praktik notebook analisis data yang dapat direproduksi. **Target:** mahasiswa pemula yang menggunakan notebook untuk tugas atau proyek. **Objective:** membantu pembaca memahami tiga praktik dasar: mencatat sumber data, menjelaskan dependensi, dan menguji ulang notebook.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Kasus dan materi publik di bawah merupakan rancangan simulasi, bukan unggahan yang telah diterbitkan.
 
-{{< include ../includes/evidence-template.md >}}
+## 2. TAIDA map untuk komunikasi publik
+
+| Tahap | Penerapan |
+|---|---|
+| Tracking | Kenali pengetahuan awal dan pertanyaan audiens |
+| Analysis | Pisahkan fakta teknis, asumsi, dan batas klaim |
+| Imaging | Rancang pesan singkat dengan contoh praktis |
+| Decision | Pilih kanal dan format yang sesuai |
+| Action | Publikasikan setelah verifikasi, lalu pantau respons |
+
+## 3. Public artifact: rancangan unggahan
+
+**Judul:** Notebook analisis yang bisa dijalankan ulang dimulai dari dokumentasi
+
+Notebook yang berhasil dijalankan di laptop pembuatnya belum tentu mudah dijalankan oleh orang lain. Agar analisis lebih mudah diperiksa dan dilanjutkan:
+
+1. Catat sumber dan versi dataset yang digunakan.
+2. Tulis dependensi serta langkah menjalankan notebook.
+3. Jalankan ulang notebook dari awal pada lingkungan yang bersih.
+4. Jelaskan arti variabel dan batas interpretasi hasil.
+5. Jangan publikasikan data pribadi atau data yang belum mendapat izin.
+
+Tujuannya bukan membuat dokumentasi panjang, melainkan membuat proses analisis dapat dipahami dan diperiksa. Selalu sesuaikan praktik dengan aturan institusi dan ketentuan pemilik data.
+
+## 4. Evidence sources dan batas klaim
+
+Artifact ini adalah edukasi umum berbasis prinsip dokumentasi dan reproduksibilitas. Sebelum publikasi nyata, penulis perlu menautkan panduan resmi perangkat yang digunakan, dokumentasi proyek, atau kebijakan institusi yang relevan. Jangan menyebut angka keberhasilan, hasil survei, atau klaim “terbukti meningkatkan produktivitas” tanpa data pendukung.
+
+## 5. Context-collapse dan reputation check
+
+| Risiko | Pemeriksaan sebelum publikasi |
+|---|---|
+| Pembaca menganggap tips berlaku untuk semua konteks | Nyatakan bahwa aturan institusi dan jenis data dapat berbeda |
+| Contoh membocorkan data proyek | Gunakan data sintetis atau data yang diizinkan |
+| Bahasa terdengar menyalahkan pemula | Gunakan nada suportif dan tidak menghakimi |
+| Klaim teknis berubah karena versi perangkat | Cantumkan versi atau tautan dokumentasi yang relevan |
+
+## 6. Response dan correction protocol
+
+Jika pembaca menemukan kesalahan, penulis memeriksa sumber, mengakui bagian yang keliru, memperbaiki artifact, dan mencatat tanggal serta ringkasan perubahan. Kritik yang berupa pertanyaan dijawab dengan penjelasan; komentar yang berisi data sensitif tidak dikutip ulang dan perlu ditangani dengan menjaga privasi.
+
+## 7. Refleksi
+
+Komunikasi publik memperluas dampak sekaligus memperbesar risiko salah tafsir. Karena itu, pesan perlu ringkas tetapi tidak menghilangkan konteks, batas bukti, dan tanggung jawab penulis.

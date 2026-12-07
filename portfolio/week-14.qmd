@@ -1,25 +1,65 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+status: "Draft simulasi — perlu validasi evidence nyata"
+self_score: "Belum dinilai"
+assessor_score: "Belum dinilai"
+description: "Merancang penggunaan AI dengan peran terbatas, human revision, batas privasi, dan akuntabilitas."
+categories: [Portfolio, Communication]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
 ---
 
-## Kompetensi target
+# AI-Mediated Communication Design
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
 
-## Evidence wajib
+## 1. Persons, characters, objective, dan state
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+Kasus tetap berupa tim mahasiswa yang menyiapkan notebook analisis data. Rani bertanggung jawab atas validitas teknis; Bima menulis penjelasan; Sinta mengoordinasikan pekerjaan; pembimbing memberi arahan akademik. Tujuan penggunaan AI adalah membantu memperjelas instruksi notebook dan memeriksa keterbacaan, bukan menggantikan keputusan teknis atau akademik.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. AI role dan batasnya
 
-{{< include ../includes/evidence-template.md >}}
+| Peran AI yang diizinkan | Peran yang tidak didelegasikan |
+|---|---|
+| Mengusulkan struktur README | Memutuskan validitas metodologi |
+| Menyederhanakan kalimat teknis | Mengarang hasil atau sumber |
+| Membuat checklist review awal | Menyetujui penggunaan dataset |
+| Mengidentifikasi ambiguitas instruksi | Menentukan interpretasi akhir tanpa verifikasi |
+
+## 3. Prompt dan contoh output
+
+**Prompt simulasi:** “Bertindak sebagai editor dokumentasi teknis. Susun ulang instruksi menjalankan notebook untuk mahasiswa pemula. Jangan menambahkan nama library, versi, perintah instalasi, atau klaim yang tidak tersedia dalam teks sumber. Tandai informasi yang belum diketahui sebagai pertanyaan.”
+
+**Contoh output AI (ilustratif):**
+- Prasyarat lingkungan belum disebutkan; tambahkan versi Python dan daftar dependensi.
+- Urutan menjalankan sel perlu dijelaskan.
+- Sumber dataset dan cara memperoleh akses perlu dicantumkan.
+
+Output tersebut merupakan saran, bukan fakta. Versi perangkat dan perintah instalasi harus diverifikasi oleh analis.
+
+## 4. Human revision dan keputusan
+
+Rani memeriksa saran teknis terhadap lingkungan proyek dan dokumentasi resmi. Bima menyesuaikan istilah agar sesuai dengan isi notebook. Sinta memastikan owner dan tenggat jelas. Pembimbing tetap menjadi pihak yang memberi arahan untuk aspek akademik. Saran yang tidak dapat diverifikasi dihapus atau ditandai sebagai pertanyaan.
+
+Contoh revisi manusia: saran “cantumkan versi Python” diterima sebagai checklist, tetapi nomor versi tidak diisi sampai lingkungan proyek diperiksa.
+
+## 5. Privacy, authority, dan risk review
+
+- Jangan memasukkan dataset pribadi, data responden, kredensial, token, atau dokumen terbatas ke layanan AI.
+- Gunakan cuplikan sintetis atau teks yang telah diizinkan.
+- Periksa kebijakan institusi dan ketentuan layanan AI yang digunakan.
+- Simpan keputusan akhir dan alasan perubahan pada manusia yang bertanggung jawab.
+- Jangan menganggap output AI sebagai sumber rujukan atau bukti empiris.
+
+## 6. Mengapa tidak menggunakan AI lebih banyak?
+
+AI tidak memiliki kewenangan untuk menyetujui akses data, menilai konteks etika penelitian, atau menjamin hasil analisis benar. Penggunaan berlebihan juga dapat mengaburkan siapa yang bertanggung jawab atas keputusan dan membuat tim menerima saran yang terdengar meyakinkan tetapi tidak terverifikasi.
+
+## 7. Refleksi
+
+AI paling bermanfaat sebagai alat bantu terbatas untuk menyusun dan menguji kejelasan komunikasi. Human competence, authority, dan relationship tetap dijaga melalui verifikasi, persetujuan, dan tanggung jawab yang eksplisit.
