@@ -291,13 +291,27 @@ ul.task-list li input[type="checkbox"] {
 
 
 </header>
-
-
-<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
-
-
+<style>
+.uas-meta{border-left:5px solid #b21e2b;background:#f8f1ec;padding:1rem 1.2rem;margin:1rem 0 1.5rem}
+.uas-status{border-left:5px solid #b21e2b;background:#fff4e5;padding:1rem 1.2rem;margin:1.2rem 0}
+.uas-ok{border-left:5px solid #287a4b;background:#eef8f1;padding:1rem 1.2rem;margin:1rem 0}
+.uas-table{width:100%;overflow-x:auto} .uas-table table{min-width:720px}
+.uas-small{font-size:.92em;color:#555} .uas-badge{font-weight:700;color:#8e1520}
+</style>
+<p><a href="index.html">Kembali ke indeks portfolio</a></p>
+<div class="uas-meta"><strong>Bahan showcase:</strong> <a href="https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx">Paper TAIDA</a> · <a href="https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx">Slide deck TAIDA</a><br><strong>Artefak:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/32">K-C02 · PR #32</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/29">S-C02 · PR #29</a></div>
+<h2>Masalah dan kebutuhan pengguna</h2>
+<p>Notebook bisa berhasil di lingkungan penulis, tetapi mahasiswa lain dapat terhenti sebelum analisis dimulai jika lokasi dataset dan instruksi setup tidak cocok dengan kondisi mereka. Discovery mengidentifikasi tiga kebutuhan: notebook dan dataset yang mudah ditemukan bersama, panduan upload/path Colab, dan contoh output untuk memeriksa hasil.</p>
+<h2>Alur demonstrasi yang disiapkan</h2>
+<ol><li>Buka K-C02 dan jelaskan perbedaan data yang sudah dibersihkan dengan kesimpulan yang tervalidasi.</li><li>Buka notebook S-C02; tunjukkan pemeriksaan dataset, seed, checksum dan validasi.</li><li>Bandingkan korelasi imputasi median (<code>n=142, r=0.727</code>), eksklusi baris (<code>n=126, r=0.792</code>), dan complete-case (<code>n=108, r=0.801</code>).</li><li>Tunjukkan grafik distribusi, korelasi, regresi dan residu; tekankan bahwa korelasi bukan bukti kausalitas.</li><li>Tutup dengan hasil pengujian: Ariya menjalankan notebook hingga selesai; P4 dan P5 memahami konsep tetapi belum dapat mereproduksi seluruh notebook karena lokasi dataset tidak jelas bagi mereka.</li></ol>
+<p class="uas-small">Urutan di atas adalah alur demonstrasi yang dapat dipakai dengan slide deck. Bukti pelaksanaan acara/showcase langsung, pertanyaan audiens, dan daftar hadir belum disertakan; halaman ini tidak menyatakan sesi langsung sudah berlangsung.</p>
+<h2>TAIDA dan peran kontribusi</h2>
+<ul><li><strong>Tracking:</strong> menghimpun sinyal dari P1–P3 dan pengalaman uji P4–P5.</li><li><strong>Analysing:</strong> menganalisis hambatan setup/data dan risiko klaim kausalitas.</li><li><strong>Imaging:</strong> membayangkan paket Notebook + dataset + README Colab + contoh output.</li><li><strong>Deciding:</strong> memilih perbaikan setup sebagai prioritas karena hambatan muncul sebelum analisis.</li><li><strong>Acting:</strong> rencana menyiapkan README, memastikan dataset dapat dibagikan, menguji dua pengguna baru tanpa bantuan, lalu memperbaiki panduan.</li></ul>
+<ul><li><strong>II (kontribusi individual):</strong> Ariya menulis dan merevisi K-C02, menjalankan notebook di Colab, serta meninjau C-C01 pada PR #16.</li><li><strong>CI (kolaborasi):</strong> integrasi Tim 07–08 ditautkan melalui C-C01/PR #16 dan artefak Tim 08.</li><li><strong>AI:</strong> membantu drafting, perapian bahasa, dan draf kode; keluaran penting diperiksa manusia dan AI tidak diperlakukan sebagai sumber.</li></ul>
+<h2>Hasil, perubahan, dampak, dan keterbatasan</h2>
+<ul><li><strong>Hasil:</strong> notebook berjalan pada eksekusi Ariya; dua pengguna luar tim menyelesaikan tugas pemahaman, tetapi tidak menyelesaikan eksekusi penuh karena dataset tidak ditemukan.</li><li><strong>Perubahan:</strong> K-C02 diperbarui menanggapi review Natasha, termasuk penjelasan homoskedastisitas, assert informatif, dan rincian pemeriksaan manusia terhadap bantuan AI.</li><li><strong>Dampak yang dapat dinyatakan:</strong> pengujian menunjukkan petunjuk file dan setup perlu dibuat lebih jelas. Dampak pembelajaran jangka panjang belum diukur.</li><li><strong>Keterbatasan:</strong> dataset sintetis, hanya dua peserta eksternal, tidak ada uji ulang independen oleh anggota lain yang tercatat, dan belum ada bukti showcase langsung.</li></ul>
+<h2>Masukan dan tindak lanjut</h2>
+<p>P4 meminta satu paket notebook-dataset dan petunjuk unggah. P5 meminta contoh output tiap tahap dan penjelasan sederhana imputasi versus eksklusi. Natasha (Tim 09) meminta homoskedastisitas, pesan assert yang jelas, rincian penggunaan AI, serta bukti eksekusi/uji pengguna; tindak lanjut tekstual tercatat pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/32#issuecomment-7463571817">komentar Ariya di PR #32</a>. Catatan Q&amp;A dari sesi showcase belum tersedia.</p>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -704,7 +718,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Ariya Nanda Harimawan (18225089)</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

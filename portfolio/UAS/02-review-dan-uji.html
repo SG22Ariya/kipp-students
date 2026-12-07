@@ -291,43 +291,30 @@ ul.task-list li input[type="checkbox"] {
 
 
 </header>
-
-
-<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Bukti</th>
-<th>Temuan/masukan</th>
-<th>Tindakan dan hasil revisi</th>
-<th>Kontributor dan tautan</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-</tr>
-<tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-</tr>
-</tbody>
-</table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
-
-
+<style>
+.uas-meta{border-left:5px solid #b21e2b;background:#f8f1ec;padding:1rem 1.2rem;margin:1rem 0 1.5rem}
+.uas-status{border-left:5px solid #b21e2b;background:#fff4e5;padding:1rem 1.2rem;margin:1.2rem 0}
+.uas-ok{border-left:5px solid #287a4b;background:#eef8f1;padding:1rem 1.2rem;margin:1rem 0}
+.uas-table{width:100%;overflow-x:auto} .uas-table table{min-width:720px}
+.uas-small{font-size:.92em;color:#555} .uas-badge{font-weight:700;color:#8e1520}
+</style>
+<p><a href="index.html">Kembali ke indeks portfolio</a></p>
+<div class="uas-meta"><strong>Artefak utama:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/32">K-C02 · PR #32</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/29">S-C02 · PR #29</a><br><strong>Integrasi terkait:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">C-C01 · PR #16</a></div>
+<h2>Review lintas tim</h2>
+<div class="uas-table"><table><thead><tr><th>Reviewer / tanggal</th><th>Temuan</th><th>Tindak lanjut dan bukti</th><th>Keputusan / tautan</th></tr></thead><tbody>
+<tr><td>Natasha Aurellia · Tim 09<br>6 Desember 2026</td><td>Meminta penjelasan homoskedastisitas, contoh assert dengan pesan gagal yang informatif, rincian bantuan AI dan pemeriksaan manusia, eksekusi ulang notebook oleh anggota lain, serta uji pengguna eksternal. Ia juga meminta DOI/sumber dibuka dan diperiksa.</td><td>Penjelasan homoskedastisitas, pesan assert, dan deklarasi AI diperinci pada K-C02. Respons Ariya menjelaskan perubahan pada commit <code>f16bcad</code>. Status yang tercatat pada review awal tetap Request changes; jangan mengganti keputusan reviewer.</td><td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/32#pullrequestreview-6210451661">Review Natasha pada PR #32</a><br><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/32#issuecomment-7463571817">Tanggapan Ariya</a></td></tr>
+<tr><td>Ariya Nanda Harimawan · Tim 08<br>6 Desember 2026</td><td>Meninjau integrasi studi kasus C-C01/learning path Tim 07–08. Review menyarankan penyelarasan estimasi durasi jalur Tim 08.</td><td>Review disampaikan sebagai peer review di PR #16. PR kemudian merged; komentar review tetap menjadi bukti kontribusi.</td><td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16#pullrequestreview-6208761838">Review Ariya pada PR #16</a></td></tr>
+</tbody></table></div>
+<h2>Uji notebook dan uji pengguna</h2>
+<div class="uas-table"><table><thead><tr><th>Siapa / tanggal</th><th>Tugas dan hasil</th><th>Batas dan tindak lanjut</th></tr></thead><tbody>
+<tr><td>Ariya · 7 Desember 2026</td><td>Menjalankan notebook S-C02 di Google Colab dengan Run All. Berdasarkan laporan Ariya dan keluaran yang dibagikan, notebook selesai tanpa error dan menghasilkan grafik distribusi serta verifikasi korelasi/residu.</td><td>Ini bukti eksekusi oleh penulis; bukan eksekusi independen oleh anggota lain. Notebook S-C02 diajukan terpisah pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/29">PR #29</a>.</td></tr>
+<tr><td>P4 · mahasiswa pemula, di luar tim · 7 Desember 2026</td><td>Memahami perbedaan korelasi imputasi median <code>r=0.727</code> dan eksklusi <code>r=0.792</code>, serta batas klaim kausalitas. Menemukan bahwa dataset perlu diunggah terpisah dan bingung menentukan lokasi file.</td><td>Tidak berhasil menjalankan notebook sampai akhir karena dataset tidak tersedia pada lokasi yang dibutuhkan. Saran: sertakan notebook dan dataset satu paket serta beri petunjuk unggah yang jelas.</td></tr>
+<tr><td>P5 · mahasiswa dengan pengalaman menengah, di luar tim · 7 Desember 2026</td><td>Memahami dampak perbedaan metode penanganan data kosong dan bahwa korelasi tidak membuktikan sebab-akibat. Menilai struktur kode mudah diikuti.</td><td>Tidak dapat menjalankan notebook penuh karena dataset pendukung tidak tersedia baginya. Saran: berikan contoh output tiap tahap dan jelaskan perbedaan imputasi/eksklusi.</td></tr>
+</tbody></table></div>
+<p><strong>Kesimpulan uji:</strong> pemahaman konsep pada dua pengguna dilaporkan berhasil; reproduksi mandiri notebook oleh P4/P5 belum berhasil. Ariya berhasil menjalankan notebooknya sendiri. Sampel hanya dua orang dan tidak mewakili seluruh mahasiswa.</p>
+<h2>Referensi dan penggunaan AI</h2>
+<p>K-C02 mencantumkan referensi Sandve et al. (2013), Anscombe (1973), Spearman (1904), Simmons et al. (2011), McKinney (2010), serta dokumentasi resmi <code>pandas.DataFrame.corr</code>. Naskah mencatat bahwa tautan DOI/sumber perlu dibuka langsung sebelum dikutip. Angka diverifikasi manusia dengan hitung ulang independen pada dataset sintetis; data tidak memuat identitas mahasiswa nyata.</p>
+<p>Asisten AI membantu menyusun kerangka, memperbaiki bahasa, dan menyarankan draf kode/notebook. Manusia memeriksa angka, dataset, referensi, interpretasi kausalitas, dan keluaran notebook. Untuk halaman portfolio ini, AI juga membantu merangkum materi yang tersedia; klaim yang belum didukung bukti ditandai belum terverifikasi.</p>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +721,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Ariya Nanda Harimawan (18225089)</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
