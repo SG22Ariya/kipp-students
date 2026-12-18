@@ -1,70 +1,122 @@
 ---
 title: "Public Contribution Challenge"
+subtitle: "Notebook analisis yang lebih mudah dijalankan ulang"
+lang: id-ID
 week: 13
-status: "Draft simulasi — perlu validasi evidence nyata"
-self_score: "Belum dinilai"
+status: "Revisi — menunggu publikasi dan bukti autentik"
+self_score: "Menunggu rubrik resmi"
 assessor_score: "Belum dinilai"
-description: "Menyampaikan core meaning kepada publik secara sederhana, akurat, kontekstual, dan bertanggung jawab."
+description: "Rancangan kontribusi publik tentang dokumentasi dan reproduksibilitas notebook analisis data."
 categories: [Portfolio, Communication]
 format:
   html:
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     number-sections: true
-    code-fold: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
+    anchor-sections: true
+    smooth-scroll: true
 ---
 
-# Public Contribution Challenge
+> **Status integritas:** bahan awal menyebut studi kasus ini sebagai simulasi. Revisi ini mempertahankan status tersebut. Naskah unggahan di bawah adalah rancangan; saya belum menyatakan bahwa unggahan, percakapan, tanggapan audiens, atau pengukuran dampak telah terjadi. Lengkapi bagian bukti hanya dengan kegiatan yang benar-benar dilakukan.
 
-> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
+## Tujuan dan audiens
 
-## 1. Public character, target, dan objective
+**Karakter publik.** Mahasiswa yang membagikan kiat praktis untuk membantu teman sekelas membuat notebook analisis lebih mudah dipahami dan dijalankan ulang.
 
-**Karakter publik:** mahasiswa yang membagikan pembelajaran tentang praktik notebook analisis data yang dapat direproduksi. **Target:** mahasiswa pemula yang menggunakan notebook untuk tugas atau proyek. **Objective:** membantu pembaca memahami tiga praktik dasar: mencatat sumber data, menjelaskan dependensi, dan menguji ulang notebook.
+**Audiens utama.** Mahasiswa pemula yang memakai Jupyter Notebook untuk tugas kuliah, sudah dapat menjalankan sel, tetapi belum terbiasa mencatat sumber data, dependensi, dan langkah menjalankan ulang.
 
-Kasus dan materi publik di bawah merupakan rancangan simulasi, bukan unggahan yang telah diterbitkan.
+**Dasar pemilihan audiens.** Ini asumsi desain, bukan hasil wawancara atau survei. Audiens dipersempit agar contoh, istilah, dan ajakan tindakannya relevan. Jika saya mendapat masukan langsung, saya akan menyesuaikan bahasa dan fokus materi.
 
-## 2. TAIDA map untuk komunikasi publik
+**Tujuan komunikasi.** Setelah membaca materi, audiens diharapkan dapat menyebutkan tiga pemeriksaan sebelum berbagi notebook: asal data, dependensi yang diperlukan, dan hasil uji ulang dari awal. Ajakan tindakannya adalah memilih dan melakukan sedikitnya satu pemeriksaan pada notebook milik sendiri.
 
-| Tahap | Penerapan |
+**Pesan inti.** Notebook yang bisa dijalankan pada perangkat pembuatnya belum tentu dapat dijalankan ulang oleh orang lain. Dokumentasi sumber, lingkungan, dan urutan eksekusi membantu pembaca memeriksa prosesnya; data dan kredensial tetap harus dibagikan dengan aman.
+
+## Peta TAIDA
+
+| Tahap | Penerapan pada tantangan ini |
 |---|---|
-| Tracking | Kenali pengetahuan awal dan pertanyaan audiens |
-| Analysis | Pisahkan fakta teknis, asumsi, dan batas klaim |
-| Imaging | Rancang pesan singkat dengan contoh praktis |
-| Decision | Pilih kanal dan format yang sesuai |
-| Action | Publikasikan setelah verifikasi, lalu pantau respons |
+| **Tracking** | Mulai dari kebutuhan yang mungkin dihadapi mahasiswa pemula: notebook berjalan di laptop sendiri, tetapi sulit dipahami atau dijalankan oleh orang lain. Ini hipotesis awal yang perlu diuji melalui percakapan atau respons nyata. |
+| **Analysis** | Pisahkan saran yang didukung sumber dari asumsi. Panduan Cal-ITP menganjurkan menjalankan notebook dari awal sampai akhir tanpa intervensi dan menjelaskan akses data; ARDC membahas metadata, dependensi, provenance, dan lisensi. Kebutuhan teknis tiap proyek tetap berbeda. |
+| **Imaging** | Gunakan carousel enam panel dengan satu pesan utama per panel, contoh istilah yang akrab bagi mahasiswa, kontras teks yang terbaca, dan teks alternatif untuk gambar. |
+| **Decision** | Rancangan kanal: carousel Instagram untuk komunitas mahasiswa, apabila kanal publik dan audiens sasaran memang aktif di sana. Sebelum unggah, periksa aturan tugas, privasi akun, izin materi, keterbacaan, serta tautan rujukan. |
+| **Action** | Publikasikan setelah pemeriksaan akhir. Simpan tautan dan tangkapan layar bertanggal; setelah tujuh hari, catat respons yang terlihat tanpa mengarang angka atau mengutip komentar pribadi tanpa izin. Status tindakan saat revisi: **belum dibuktikan**. |
 
-## 3. Public artifact: rancangan unggahan
+## Artifact publik: rancangan carousel
 
-**Judul:** Notebook analisis yang bisa dijalankan ulang dimulai dari dokumentasi
+Materi ini dapat diubah menjadi enam panel. Teks alternatif di bawah menjelaskan isi panel bagi pembaca yang menggunakan pembaca layar.
 
-Notebook yang berhasil dijalankan di laptop pembuatnya belum tentu mudah dijalankan oleh orang lain. Agar analisis lebih mudah diperiksa dan dilanjutkan:
+| Panel | Teks utama pada gambar | Teks alternatif yang disarankan |
+|---|---|---|
+| 1 | **Notebook-mu jalan. Bisa dijalankan orang lain?**<br>5 cek sebelum berbagi analisis. | Sampul carousel bertanya apakah notebook dapat dijalankan orang lain, dengan subjudul lima pemeriksaan sebelum berbagi analisis. |
+| 2 | **1. Tunjukkan asal datanya.**<br>Catat nama dataset, sumber atau tautannya, versi/tanggal yang dipakai, dan batas izin penggunaannya. | Panel pertama meminta pembaca mencatat asal, versi, dan izin penggunaan dataset. |
+| 3 | **2. Catat yang dibutuhkan untuk menjalankannya.**<br>Tulis bahasa, pustaka atau dependensi, versi penting, dan langkah menyiapkan lingkungan. | Panel kedua menjelaskan agar kebutuhan perangkat lunak dan langkah menyiapkan lingkungan didokumentasikan. |
+| 4 | **3. Uji dari awal.**<br>Mulai ulang kernel, jalankan semua sel berurutan, lalu periksa apakah hasilnya muncul tanpa langkah tersembunyi. | Panel ketiga meminta pembaca memulai ulang kernel dan menjalankan semua sel berurutan untuk memeriksa notebook. |
+| 5 | **4. Bantu pembaca mengikuti alurnya.**<br>Tambahkan judul bagian, penjelasan singkat, arti variabel penting, dan batas interpretasi hasil. | Panel keempat menyarankan judul bagian, penjelasan, arti variabel, dan batas interpretasi. |
+| 6 | **5. Bagikan dengan aman.**<br>Hapus data pribadi, data terbatas, dan kredensial. Pilih satu cek di atas untuk notebook-mu hari ini. | Panel terakhir mengingatkan pembaca menghapus informasi sensitif dan memilih satu pemeriksaan untuk dilakukan. |
 
-1. Catat sumber dan versi dataset yang digunakan.
-2. Tulis dependensi serta langkah menjalankan notebook.
-3. Jalankan ulang notebook dari awal pada lingkungan yang bersih.
-4. Jelaskan arti variabel dan batas interpretasi hasil.
-5. Jangan publikasikan data pribadi atau data yang belum mendapat izin.
+### Caption unggahan
 
-Tujuannya bukan membuat dokumentasi panjang, melainkan membuat proses analisis dapat dipahami dan diperiksa. Selalu sesuaikan praktik dengan aturan institusi dan ketentuan pemilik data.
+Notebook yang berhasil dijalankan di laptop pembuatnya belum tentu mudah diperiksa atau dijalankan ulang oleh orang lain. Sebelum membagikan notebook, coba:
 
-## 4. Evidence sources dan batas klaim
+1. catat sumber dan versi data;
+2. jelaskan dependensi serta cara menyiapkan lingkungan;
+3. mulai ulang kernel dan jalankan semua sel dari awal;
+4. tambahkan penjelasan singkat tentang alur dan batas hasil; dan
+5. pastikan data serta kredensial aman untuk dibagikan.
 
-Artifact ini adalah edukasi umum berbasis prinsip dokumentasi dan reproduksibilitas. Sebelum publikasi nyata, penulis perlu menautkan panduan resmi perangkat yang digunakan, dokumentasi proyek, atau kebijakan institusi yang relevan. Jangan menyebut angka keberhasilan, hasil survei, atau klaim “terbukti meningkatkan produktivitas” tanpa data pendukung.
+Pilih satu pemeriksaan yang akan kamu lakukan pada notebook-mu hari ini. Kalau nyaman, ceritakan langkah yang kamu pilih di komentar.
 
-## 5. Context-collapse dan reputation check
+Panduan yang saya gunakan: [Working with Jupyter notebooks — Cal-ITP Data Services](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html) dan [FAIR for Jupyter Notebooks — Australian Research Data Commons](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/). Praktik yang tepat bergantung pada aturan kampus, lisensi, sensitivitas data, dan kebutuhan proyek.
 
-| Risiko | Pemeriksaan sebelum publikasi |
+## Dukungan bukti dan batas klaim
+
+| Pernyataan dalam materi | Dukungan | Batas klaim |
+|---|---|---|
+| Menjalankan notebook dari awal hingga akhir membantu menemukan ketergantungan pada urutan sel atau langkah tersembunyi. | [Cal-ITP Data Services](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html) menyarankan menjalankan notebook dari awal sampai akhir tanpa intervensi. | Ini pemeriksaan praktis, bukan jaminan bahwa hasil ilmiah benar atau dapat direproduksi pada setiap perangkat. |
+| Dokumentasi akses data, pustaka, metadata, dan provenance membantu orang lain memahami atau menggunakan notebook. | [Australian Research Data Commons (ARDC)](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/) merangkum rekomendasi FAIR untuk notebook, termasuk dependensi, metadata, provenance, dan lisensi. | Rekomendasi perlu disesuaikan dengan konteks bidang, lisensi, keamanan, dan kebijakan institusi. |
+| Informasi sensitif tidak boleh ikut terunggah tanpa izin. | Ini batas etis dan praktik keamanan yang harus diperiksa terhadap kebijakan pemilik data serta institusi. | Jangan mengunggah dataset, identitas, kata sandi, token, atau informasi privat untuk sekadar membuat contoh lebih meyakinkan. |
+
+Saya tidak menggunakan angka keberhasilan, klaim produktivitas, hasil survei, atau testimoni. Jika versi panduan atau kebijakan yang relevan berubah, tautan dan saran perlu diperiksa lagi sebelum publikasi.
+
+## Pemeriksaan risiko dan reputasi
+
+| Risiko | Langkah pencegahan sebelum unggah |
 |---|---|
-| Pembaca menganggap tips berlaku untuk semua konteks | Nyatakan bahwa aturan institusi dan jenis data dapat berbeda |
-| Contoh membocorkan data proyek | Gunakan data sintetis atau data yang diizinkan |
-| Bahasa terdengar menyalahkan pemula | Gunakan nada suportif dan tidak menghakimi |
-| Klaim teknis berubah karena versi perangkat | Cantumkan versi atau tautan dokumentasi yang relevan |
+| Tips dianggap cocok untuk semua mata kuliah atau perangkat | Nyatakan bahwa lingkungan dan aturan institusi dapat berbeda; hindari janji bahwa lima langkah menjamin hasil identik. |
+| Data pribadi, rahasia, atau berlisensi terbatas ikut tersebar | Tinjau setiap tangkapan layar dan contoh; gunakan data sintetis atau contoh yang izinnya jelas. Hapus token dan kredensial. |
+| Istilah teknis membuat pemula merasa disalahkan | Gunakan nada mengajak, jelaskan istilah seperlunya, dan minta pembaca memilih satu langkah kecil. |
+| Rujukan atau praktik teknis berubah | Buka tautan sebelum publikasi, cantumkan sumber, dan koreksi materi jika sumber berubah. |
+| Gambar tidak dapat diakses sebagian audiens | Sertakan teks alternatif, jangan mengandalkan warna saja untuk menyampaikan makna, dan pastikan teks utama terbaca. |
 
-## 6. Response dan correction protocol
+## Respons, koreksi, dan evaluasi
 
-Jika pembaca menemukan kesalahan, penulis memeriksa sumber, mengakui bagian yang keliru, memperbaiki artifact, dan mencatat tanggal serta ringkasan perubahan. Kritik yang berupa pertanyaan dijawab dengan penjelasan; komentar yang berisi data sensitif tidak dikutip ulang dan perlu ditangani dengan menjaga privasi.
+Jika pembaca mengoreksi informasi, saya akan memeriksa rujukan terlebih dahulu, mengakui kesalahan secara terbuka, memperbarui materi, lalu mencatat tanggal dan ringkasan koreksi. Saya tidak akan mengulang komentar yang memuat data sensitif. Saya akan meminta izin sebelum memakai nama atau mengutip tanggapan seseorang.
 
-## 7. Refleksi
+Tujuh hari setelah publikasi, saya berencana mencatat tautan, tanggal, jangkauan atau interaksi yang memang tersedia di platform, pertanyaan yang muncul, serta satu hal yang akan diperbaiki. Angka dan tanggapan hanya akan dicatat jika benar-benar terlihat; jumlah tayangan bukan bukti bahwa pembaca memahami pesan.
 
-Komunikasi publik memperluas dampak sekaligus memperbesar risiko salah tafsir. Karena itu, pesan perlu ringkas tetapi tidak menghilangkan konteks, batas bukti, dan tanggung jawab penulis.
+## Bukti kegiatan nyata yang perlu dilengkapi
+
+**Status berdasarkan bahan yang tersedia:** belum ada bukti bahwa rancangan ini telah dipublikasikan atau mendapat respons audiens.
+
+Setelah melakukan kegiatan yang sebenarnya, lengkapi:
+
+- **Kanal dan tanggal publikasi:** isi setelah unggahan dilakukan.
+- **Tautan publik:** lampirkan tautan yang dapat diperiksa penilai.
+- **Bukti unggahan:** lampirkan tangkapan layar bertanggal; samarkan nama, wajah, atau informasi pribadi yang tidak perlu.
+- **Respons audiens:** catat hanya respons yang benar-benar diterima; jika tidak ada, tulis “belum ada respons”.
+- **Perubahan setelah masukan:** jelaskan masukan, keputusan, dan perubahan yang benar-benar dibuat; jika belum ada perubahan, tulis demikian.
+
+Jangan mengisi bagian ini dengan skenario atau angka rekaan. Jika penilaian tugas mensyaratkan kontribusi publik yang sudah dilakukan, rancangan saja belum membuktikan syarat tersebut.
+
+## Refleksi
+
+Menyampaikan kiat teknis kepada publik berarti membuatnya mudah dipahami tanpa menyederhanakan batasnya secara berlebihan. Dalam rancangan ini, langkah uji ulang dipasangkan dengan dokumentasi sumber dan lingkungan, sementara batas privasi disebutkan secara langsung. Asumsi tentang kebutuhan audiens belum divalidasi. Setelah publikasi dan respons nyata tersedia, refleksi ini perlu diperbarui dengan apa yang dipahami pembaca, bagian yang membingungkan, dan koreksi yang benar-benar dilakukan.
+
+## Referensi
+
+- Australian Research Data Commons. (2025). [FAIR for Jupyter Notebooks: A Practical Guide](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/).
+- Cal-ITP Data Services. (2023). [Working with Jupyter notebooks](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html).
