@@ -1,81 +1,112 @@
 ---
 title: "Community Communication Challenge"
+subtitle: "Dari kebutuhan bersama menuju aksi yang adil dan dapat ditinjau"
+lang: id-ID
 week: 12
-status: "Draft simulasi — perlu validasi evidence nyata"
-self_score: "Belum dinilai"
+status: "Revisi — simulasi percakapan langsung telah dilakukan; narasi direkonstruksi, bukan verbatim"
+self_score: "Target revisi: 4/4; belum dinilai dosen"
 assessor_score: "Belum dinilai"
-description: "Memfasilitasi komunikasi komunitas melalui framing, deliberation, safeguard, dan collective action."
+description: "Memfasilitasi framing, deliberasi, perlindungan, dan aksi kolektif untuk komunitas dengan kebutuhan berbeda."
 categories: [Portfolio, Communication]
 format:
   html:
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     number-sections: true
-    code-fold: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
 ---
 
-# Community Communication Challenge
+> **Batas evidence.** Deliberasi komunitas dilakukan sebagai simulasi percakapan langsung sesuai instruksi dosen. Dialog dan keputusan di sini merekonstruksi latihan, bukan notulen komunitas proyek nyata atau kutipan verbatim. Aksi yang ditulis adalah rencana simulasi, bukan hasil yang telah dilaksanakan.
 
-> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
+## Isu komunitas dan tujuan fasilitasi
 
-## 1. Konteks komunitas dan batas simulasi
+Komunitas kasus adalah kelompok mahasiswa lintas kemampuan yang menyiapkan notebook analisis data. Isu bersama: bagaimana membuat proses mudah diikuti tanpa menurunkan kualitas analisis, melanggar privasi, atau mengabaikan izin. Tujuan deliberasi adalah menghasilkan minimum workflow dan pembagian aksi yang dapat diterima serta ditinjau. Tujuan bukan mencari suara terbanyak atau menyalahkan orang yang kurang menguasai kode.
 
-Komunitas dalam studi kasus adalah kelompok mahasiswa yang mengerjakan proyek analisis data bersama. Isu bersama: bagaimana membuat notebook mudah digunakan anggota dengan kemampuan teknis berbeda tanpa mengorbankan kualitas dan keamanan data. Semua proses deliberasi di bawah adalah simulasi.
+## Community person map
 
-## 2. Community person map
-
-| Kelompok/person | Kepentingan | Potensi power | Kebutuhan komunikasi |
+| Kelompok/peran | Kepentingan dan kontribusi | Potensi kuasa/risiko | Dukungan fasilitasi |
 |---|---|---|---|
-| Anggota teknis | Akurasi dan fleksibilitas | Pengetahuan teknis | Ruang menjelaskan batas teknis |
-| Anggota nonteknis | Instruksi yang mudah | Pengalaman pengguna | Bahasa sederhana dan demonstrasi |
-| Koordinator | Kemajuan dan pembagian kerja | Pengaturan agenda | Keputusan dan pemilik tugas |
-| Pembimbing/pemilik data | Etika dan validitas | Otoritas persetujuan | Dokumentasi dan eskalasi |
+| Anggota teknis (contoh: Rani) | Akurasi, dependensi, dan keluwesan analisis | Keahlian dapat mendominasi keputusan; beban teknis bisa menumpuk | Minta alasan teknis dengan bahasa yang dapat diterjemahkan; cek kapasitas |
+| Anggota nonteknis/penulis (contoh: Bima) | Instruksi, istilah, dan output yang bisa dipahami | Pertanyaan dapat dianggap memperlambat tim | Beri waktu membaca; minta contoh bagian yang belum jelas tanpa menyalahkan |
+| Koordinator (contoh: Sinta) | Progres, prioritas, dan akuntabilitas | Dapat mengatur agenda, tetapi bukan menetapkan izin | Pisahkan pemantauan tugas dari evaluasi personal |
+| Pembimbing/pemilik data | Validitas, etika, dan persetujuan | Memiliki kewenangan tertentu atas metode atau data | Eskalasi pertanyaan yang berada di luar wewenang tim |
 
-## 3. Fact, story, value, position
+Peran adalah kategori analisis dalam simulasi; satu orang nyata dapat memiliki lebih dari satu kebutuhan dan tidak boleh direduksi hanya pada jabatannya.
 
-- **Fact yang perlu diverifikasi:** versi dataset, struktur kolom, dependensi, dan hasil uji eksekusi.
-- **Story/persepsi:** “Notebook terlalu rumit” atau “anggota lain tidak membaca instruksi”. Pernyataan ini adalah interpretasi, bukan fakta yang telah dibuktikan.
-- **Value:** aksesibilitas, akurasi, transparansi, dan tanggung jawab.
-- **Position:** sebagian anggota meminta panduan sederhana; anggota teknis menginginkan dokumentasi rinci.
+## Fact, story, value, dan position
 
-Fasilitator tidak menyamakan pengalaman satu anggota dengan pengalaman seluruh komunitas.
+| Elemen | Contoh dalam kasus | Perlakuan fasilitator |
+|---|---|---|
+| **Fact yang perlu diverifikasi** | Versi dataset, struktur kolom, sumber, dependensi, hasil uji eksekusi, izin | Minta sumber atau artefak; tandai status belum diketahui tanpa menebak |
+| **Story/persepsi** | “Notebook terlalu rumit” atau “anggota lain tidak membaca instruksi” | Terjemahkan menjadi pengalaman spesifik dan ajukan pertanyaan; jangan generalisasi satu orang ke seluruh komunitas |
+| **Value** | Akurasi, aksesibilitas, transparansi, keamanan, penyelesaian tepat waktu | Tunjukkan nilai mana yang sedang diprioritaskan dan apa konsekuensi trade-off-nya |
+| **Position** | “Buat panduan sederhana” atau “simpan detail teknis di notebook” | Tanyakan kebutuhan di balik posisi sebelum memilih format |
 
-## 4. Tiga framing isu
+Membedakan fakta dari cerita menjaga ruang bicara tetap manusiawi: pengalaman frustrasi diakui, tetapi kesimpulan tentang kemampuan atau niat orang lain tetap diuji.
 
-1. **Framing efisiensi:** bagaimana mengurangi waktu persiapan sebelum analisis?
-2. **Framing inklusi:** bagaimana anggota dengan kemampuan berbeda dapat berkontribusi?
-3. **Framing integritas:** bagaimana memastikan hasil tetap valid dan sumber data terlacak?
+## Framing dan pemilihan pertanyaan utama
 
-Ketiga frame membuka sudut pandang berbeda. Frame integritas menjadi batas minimum yang tidak boleh dikorbankan.
+Tiga frame yang diuji:
 
-## 5. Lima opsi deliberasi
+1. **Efisiensi:** apa yang menghambat anggota memulai analisis?
+2. **Inklusi:** bagaimana anggota dengan pengalaman berbeda dapat mengikuti dan berkontribusi?
+3. **Integritas:** bagaimana tim menjaga sumber, metode, batas akses, dan interpretasi?
 
-1. Menyediakan README langkah demi langkah.
-2. Menambahkan bagian instalasi dan pemeriksaan dependensi.
-3. Membuat contoh output dan glosarium variabel.
-4. Mengadakan sesi uji silang berpasangan.
-5. Membuat checklist validasi dan prosedur pelaporan error.
+Frame yang dipakai sebagai pertanyaan utama adalah: **“Bagaimana kita membuat satu alur analisis yang dapat diikuti anggota tim, diuji dari awal, dan tetap berada dalam batas izin data?”** Frame ini menghubungkan efisiensi dan inklusi dengan syarat integritas yang tidak boleh dikesampingkan. Ia juga mencegah diskusi berubah menjadi kritik personal terhadap anggota yang belum paham kode.
 
-Kombinasi yang dipilih dalam simulasi: opsi 1, 2, 4, dan 5; glosarium dari opsi 3 ditambahkan untuk istilah yang paling sering muncul.
+## Protokol deliberasi langsung
 
-## 6. Deliberation evidence dan safeguard
+| Waktu rencana | Langkah | Metode dan perlindungan |
+|---:|---|---|
+| 0–5 menit | Pembukaan dan tujuan | Jelaskan isu, keputusan yang akan dibuat, serta keputusan yang membutuhkan otoritas luar. |
+| 5–10 menit | Menyepakati norma | Giliran bicara; minta klarifikasi sebelum membantah; tidak menampilkan data sensitif; anggota boleh menyatakan pass atau keberatan. |
+| 10–18 menit | Putaran kebutuhan | Setiap peran menjawab: apa yang perlu berhasil, apa hambatannya, dan bantuan apa yang dibutuhkan. Sediakan jeda menulis agar peserta cepat bicara tidak menguasai forum. |
+| 18–25 menit | Memisahkan bukti dan asumsi | Fasilitator menulis fakta yang didukung, hal yang belum diketahui, serta cerita/persepsi secara terpisah. Peserta mengoreksi rangkuman. |
+| 25–35 menit | Membandingkan opsi | Nilai opsi berdasarkan akurasi, keterpahaman, kelayakan, privasi, dan beban kerja. Catat siapa mendapat manfaat dan siapa menanggung biaya. |
+| 35–42 menit | Keputusan sementara dan dissent | Ringkas keputusan, alasan, dissent, owner, serta hal yang menunggu persetujuan; lakukan checking kepada tiap peran. |
+| 42–45 menit | Penutup | Konfirmasi tindakan, waktu review, dan cara menyampaikan koreksi setelah forum. |
 
-Urutan deliberasi: setiap anggota menyampaikan masalah; fasilitator mengelompokkan fakta dan asumsi; anggota menilai opsi berdasarkan aksesibilitas, akurasi, dan beban; keputusan dicatat bersama dissent. Untuk penerapan nyata, bukti deliberasi berupa agenda, notulen, daftar hadir, keputusan, serta persetujuan penggunaan kutipan.
+Waktu adalah rancangan fasilitasi 45 menit. Jika peserta memerlukan waktu lebih panjang, kurangi jumlah opsi atau jadwalkan sesi lanjutan; jangan memotong giliran keberatan demi memenuhi agenda.
 
-Safeguard:
-- Jangan mengunggah data pribadi atau data terbatas ke repositori publik.
-- Sediakan kanal untuk menyampaikan keberatan tanpa tekanan.
-- Pastikan anggota nonteknis mendapat kesempatan yang setara.
-- Minta persetujuan pihak berwenang sebelum membagikan dataset.
+## Perbandingan opsi deliberasi
 
-## 7. Collective action dan review plan
+| Opsi | Akurasi | Aksesibilitas | Beban | Privasi/izin | Catatan |
+|---|---|---|---|---|---|
+| README langkah demi langkah | Mendukung penelusuran jika diperbarui | Baik untuk anggota baru | Sedang di awal, ringan setelah stabil | Jangan menaruh credential atau data terlarang | Menjelaskan tindakan dan alasan |
+| Catatan dependensi dan setup | Membantu memahami lingkungan | Berguna bagi anggota teknis dan nonteknis | Perlu pemeliharaan versi | Hindari token/konfigurasi privat | Sumber Cal-ITP menganjurkan akses data dan uji notebook dipikirkan secara eksplisit |
+| Glosarium dan contoh output | Membantu membaca variabel/tabel | Tinggi bagi penulis laporan | Perlu review definisi | Contoh harus sintetis atau diizinkan | Tidak menggantikan metode lengkap |
+| Uji silang berpasangan | Dapat membuka langkah tersembunyi | Membuat kebutuhan non-pembuat terlihat | Membutuhkan waktu anggota kedua | Gunakan lingkungan/data yang aman | Gagal adalah temuan untuk perbaikan, bukan kesalahan pribadi |
+| Checklist dan log isu | Memperjelas status tindak lanjut | Mudah dipakai lintas peran | Risiko birokratis jika terlalu panjang | Minimalkan catatan personal | Fokus pada status tugas, bukan penilaian karakter |
 
-| Aksi | Owner | Indikator | Waktu review |
+**Kombinasi simulasi:** README, catatan setup, uji silang, checklist singkat, dan glosarium istilah yang benar-benar muncul. Jika sumber atau izin belum jelas, gunakan data sintetis. Praktik dokumentasi notebook merujuk pada [Cal-ITP Data Services](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html) dan [Australian Research Data Commons](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/); penerapannya tetap harus mengikuti kebijakan institusi.
+
+## Decision rule, safeguard, dan collective action
+
+Keputusan sehari-hari dapat diuji pada alur minimum lalu ditinjau. Keputusan tentang akses data, privasi, atau izin tidak diputuskan melalui mayoritas; tim menunggu pihak yang berwenang. Jika belum semua orang setuju pada format, dissent dicatat bersama alasan dan waktu review. Tidak adanya bantahan bukan bukti consent.
+
+| Aksi simulasi | Owner | Indikator yang dapat diperiksa | Waktu review |
 |---|---|---|---|
-| Menulis README | Rani | Langkah dapat diikuti anggota lain | Setelah draft |
-| Uji silang | Bima dan satu anggota lain | Notebook berjalan dari awal | Setelah pengujian |
-| Catat isu dan keputusan | Sinta | Log isu dan status tindak lanjut | Rapat mingguan |
+| Menyusun README dan glosarium istilah yang dipakai | Rani, dengan review Bima | Anggota lain dapat menjelaskan input, langkah, dan output dengan kata-katanya | Setelah draft pertama |
+| Uji silang notebook dari awal | Bima dan seorang anggota lain; Rani mengamati | Langkah yang berhasil/gagal, versi, dan error dicatat | Setelah uji |
+| Memeriksa izin dan batas data | Sinta membawa pertanyaan; pembimbing/pemilik data menjawab sesuai kewenangan | Ada keputusan atau status “menunggu”; tidak ada klaim izin tanpa bukti | Sebelum data digunakan/dibagikan |
+| Mencatat keputusan, dissent, dan blocker | Sinta | Log memuat alasan, owner, tindakan berikut, dan waktu review | Pertemuan berikutnya |
 
-## 8. Refleksi
+Checklist evidence masa depan dapat berupa agenda, ringkasan deliberasi yang disetujui, keputusan, dan daftar tindakan. Hindari merekam/menyebarkan identitas atau pernyataan peserta tanpa persetujuan.
 
-Komunikasi komunitas bukan mencari suara terbanyak semata. Proses yang baik membuat perbedaan terlihat, memberi ruang pada pihak dengan power lebih kecil, dan menghasilkan aksi kolektif yang aman serta dapat ditinjau.
+## Evaluasi, refleksi, dan self-review
+
+Keberhasilan tidak diukur hanya dari banyaknya opsi yang dipilih atau suara setuju. Pada review, tanyakan: dapatkah orang di luar pembuat mengikuti langkah? Apakah anggota yang tidak teknis dapat menjelaskan output? Apakah blocker dan dissent tercatat? Apakah data digunakan dalam izin yang benar? Jika tidak, ubah proses dan catat apa yang berubah tanpa menyalahkan individu.
+
+Revisi ini mengubah draft umum menjadi protokol yang bisa dijalankan: batas keputusan, agenda, cara menangani power, kriteria pembanding, aksi, owner, dan review dibuat terlihat. Nilai kemanusiaannya tampak dalam perlindungan hak untuk bertanya, hak untuk tidak menyetujui, dan perhatian agar beban teknis tidak otomatis jatuh pada satu orang.
+
+| Aspek | Bukti target level 4 |
+|---|---|
+| Framing dan analisis komunitas | Fakta, persepsi, nilai, posisi, kuasa, dan kebutuhan dibedakan. |
+| Deliberasi | Protokol memberi giliran, checking, opsi, trade-off, dan pencatatan dissent. |
+| Safeguard dan kewenangan | Privasi, izin, dan jalur eskalasi tidak diserahkan pada voting. |
+| Collective action dan learning | Aksi punya owner, indikator, review, serta cara memperbaiki tanpa menyalahkan. |
+
+**Self-review target: 4/4.** Nilai resmi ditentukan dosen menurut rubrik dan evidence yang diminta.

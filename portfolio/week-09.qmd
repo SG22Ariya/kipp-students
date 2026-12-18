@@ -1,68 +1,99 @@
 ---
 title: "Desire-State Communication"
+subtitle: "Mendengar kebutuhan sebelum merancang solusi"
+lang: id-ID
 week: 9
-status: "Draft simulasi — perlu validasi evidence nyata"
-self_score: "Belum dinilai"
+status: "Revisi — simulasi percakapan langsung telah dilakukan; narasi direkonstruksi, bukan verbatim"
+self_score: "Target revisi: 4/4; belum dinilai dosen"
 assessor_score: "Belum dinilai"
-description: "Membangun desired state bersama anggota tim dan menghubungkannya dengan solusi yang bernilai."
+description: "Membangun desired state yang dapat diuji bersama person dan menghubungkannya dengan solusi yang bernilai."
 categories: [Portfolio, Communication]
 format:
   html:
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     number-sections: true
-    code-fold: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
 ---
 
-# Desire-State Communication
+> **Batas evidence.** Percakapan langsung dilakukan dalam simulasi kelas sesuai instruksi dosen. Dialog pada portfolio ini adalah ringkasan rekonstruksi, bukan kutipan verbatim; nama menunjukkan peran dalam kasus. Rencana dan hasil yang dibayangkan tidak dinyatakan sebagai pekerjaan proyek yang sudah selesai.
 
-> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
+## Konteks dan tujuan percakapan
 
-## 1. Konteks dan batas simulasi
+Tim mahasiswa sedang menyiapkan notebook analisis data untuk proyek kampus. Dataset belum tertata dan pengalaman teknis anggota berbeda. Tujuan fasilitator bukan menjual notebook atau menganggap satu format cocok untuk semua orang, melainkan memahami hambatan, menguji ringkasan kebutuhan, lalu menyusun desired state yang dinilai bermanfaat oleh anggota.
 
-**Studi kasus simulasi berkelanjutan:** tim mahasiswa sedang menyiapkan notebook analisis data untuk proyek penelitian kampus. Tim terdiri dari koordinator proyek, analis data, penulis laporan, dan penghubung dosen. Dataset yang akan digunakan belum tertata dan anggota memiliki tingkat pengalaman teknis berbeda. Seluruh percakapan, nama peran, dan hasil di bawah ini merupakan **simulasi pembelajaran**, bukan klaim wawancara atau pengalaman nyata.
+Karakter dalam kasus: Rani, analis data; Bima, penulis laporan; Sinta, koordinator; dan dosen pembimbing yang memberi arahan akademik serta dapat meminta persetujuan terkait metode atau data. Percakapan langsung disimulasikan dengan mengambil perspektif tiap peran. Pernyataan spesifik tidak dianggap sebagai data dari tim nyata.
 
-## 2. Person dan current state
+## Tracking: current state per person
 
-| Person | Peran dan kebutuhan | Current state |
-|---|---|---|
-| Rani | Analis data; membutuhkan data yang konsisten | Menghabiskan waktu mencari versi dataset dan memperbaiki format |
-| Bima | Penulis laporan; membutuhkan hasil yang dapat dijelaskan | Sulit melacak asal angka dan perubahan analisis |
-| Sinta | Koordinator; membutuhkan progres yang dapat dipantau | Belum memiliki pembagian tugas dan tenggat yang disepakati |
-| Dosen pembimbing | Pemberi arahan; membutuhkan hasil yang dapat dipertanggungjawabkan | Belum menerima gambaran alur analisis dan kontrol kualitas |
-
-## 3. Desired state yang disepakati
-
-Dalam dua minggu, tim memiliki satu folder sumber data yang disepakati, notebook dengan instruksi menjalankan yang jelas, catatan perubahan, serta hasil analisis awal yang dapat direproduksi oleh minimal satu anggota selain pembuat notebook. Ukuran keberhasilan bukan sekadar notebook berhasil dijalankan, melainkan prosesnya dapat ditelusuri dan dipahami.
-
-## 4. Feature–benefit–value–outcome chain
-
-| Feature solusi | Benefit langsung | Value bagi person | Outcome yang diharapkan |
+| Person | Current state yang dibahas | Kebutuhan di baliknya | Constraint dan tanda untuk menguji ringkasan |
 |---|---|---|---|
-| Satu folder dataset dengan penamaan versi | Mengurangi kebingungan file | Rani dapat fokus pada analisis | Dataset yang dipakai konsisten |
-| Notebook dengan bagian setup dan instruksi | Langkah kerja lebih mudah diikuti | Bima dapat memahami sumber hasil | Analisis lebih mudah direproduksi |
-| Log perubahan dan pembagian tugas | Progres terlihat | Sinta dapat mengoordinasikan pekerjaan | Risiko pekerjaan terlewat menurun |
+| Rani, analis | Menghabiskan waktu mencari file terbaru dan menghadapi format berbeda | Sumber dan versi data yang pasti agar tidak menganalisis salinan keliru | Waktu terbatas; periksa apakah file berasal dari sumber sah dan apakah skemanya konsisten |
+| Bima, penulis | Sulit melacak asal angka yang masuk laporan | Hubungan yang jelas antara data, langkah analisis, dan output | Tidak harus memahami seluruh kode; perlu definisi variabel dan tabel yang dapat ditelusuri |
+| Sinta, koordinator | Belum tahu tugas mana yang bergantung pada keputusan data | Progres, owner, hambatan, dan waktu review yang dapat dipantau | Jadwal anggota berbeda; tenggat perlu disepakati, bukan ditetapkan sepihak |
+| Dosen pembimbing | Belum menerima gambaran sumber dan alur analisis | Keterlacakan metode serta kepatuhan aturan akademik | Persetujuan penggunaan data atau desain penelitian tidak dapat digantikan keputusan tim |
 
-## 5. Risiko, evidence threshold, dan respons
+## Dialog simulasi dan reflective checking
 
-| Risiko | Evidence minimum sebelum menyimpulkan | Respons |
+| Peran | Pertanyaan terbuka | Ringkasan kebutuhan yang dikembalikan | Checking atau koreksi yang perlu ditangkap |
+|---|---|---|---|
+| Rani | “Bagian mana yang paling sering membuat pekerjaanmu berhenti: menemukan file, memahami format, atau menjalankan analisis?” | “Kamu ingin satu sumber dan versi data yang disepakati sebelum merapikan notebook.” | Tanyakan apakah ada masalah izin atau skema selain masalah versi. Jangan menganggap masalahnya hanya penamaan file. |
+| Bima | “Informasi apa yang kamu perlukan agar angka di laporan bisa dijelaskan?” | “Kamu perlu tahu dari dataset mana angka berasal, variabel apa artinya, dan langkah apa yang mengubahnya.” | Periksa apakah ringkasan output sudah membantu atau apakah Bima juga perlu melihat logika transformasi tertentu. |
+| Sinta | “Apa yang harus terlihat tiap minggu supaya kamu bisa mendeteksi proyek mulai tertinggal?” | “Kamu perlu owner, langkah berikut, dependency, dan blocker yang terbuka.” | Tanyakan apakah review mingguan realistis; jangan menyamakan monitoring dengan pengawasan personal. |
+| Dosen pembimbing | “Bagian metode atau sumber apa yang harus saya tinjau sebelum tim melanjutkan?” | “Tim perlu membawa sumber data, definisi analisis, serta batas klaim agar arahan dapat diberikan tepat waktu.” | Konfirmasi hal mana yang memerlukan persetujuan formal dan siapa yang berwenang memberi izin. |
+
+Rangkuman di tabel adalah representasi latihan, bukan transkrip. Dalam percakapan langsung yang baik, fasilitator berhenti setelah merangkum dan memberi ruang untuk mengoreksi. Diam atau tidak membantah tidak dianggap persetujuan.
+
+## Analysis: desired state bersama
+
+**Target desain untuk dua minggu setelah persetujuan dan ketersediaan data:** tim memilih satu sumber dan versi dataset yang penggunaannya diizinkan; mencatat definisi kolom dan transformasi yang relevan; menyiapkan notebook dengan langkah menjalankan serta dependensi; lalu meminta satu anggota selain pembuat untuk menjalankan notebook dari awal pada lingkungan yang disepakati. Bima memeriksa apakah output cukup dijelaskan untuk laporan, dan Sinta melaporkan blocker serta keputusan yang masih menunggu pembimbing.
+
+Ukuran keberhasilan adalah artefak yang dapat diperiksa, bukan kesan umum bahwa “pekerjaan sudah rapi”:
+
+1. Sumber, tanggal/versi, pemilik, dan batas penggunaan data tercatat.
+2. Tidak ada credential atau data pribadi yang masuk ke artefak publik.
+3. Langkah, dependensi penting, dan output yang diharapkan dijelaskan.
+4. Uji dari awal oleh anggota kedua dicatat beserta error yang belum terselesaikan.
+5. Interpretasi hasil dibatasi pada analisis yang benar-benar dilakukan.
+
+Jangka dua minggu adalah horizon rencana simulasi, bukan janji atau bukti pencapaian. Bila data belum boleh digunakan, target bergeser ke contoh data sintetis dan permintaan persetujuan.
+
+## Feature–benefit–value–outcome
+
+| Feature solusi | Benefit yang diharapkan | Nilai bagi person | Indikator yang bisa diperiksa |
+|---|---|---|---|
+| Manifest sumber dan versi data | Mengurangi kebingungan antarfile | Rani dapat memulai dari data yang diketahui asalnya | Nama sumber, versi/tanggal, dan izin tertulis tercatat |
+| README serta sel setup | Langkah awal lebih mudah diikuti | Bima dapat melihat bagaimana angka dibuat tanpa menebak | Orang kedua dapat mengikuti langkah dan melaporkan blocker |
+| Definisi variabel dan ringkasan output | Memudahkan pembacaan hasil | Bima dapat menjelaskan tabel dengan konteks yang memadai | Variabel dan batas interpretasi tertulis |
+| Log tugas, owner, dan keputusan | Ketergantungan terlihat lebih awal | Sinta dapat mengoordinasikan tanpa menebak progres | Tiap blocker memiliki owner dan waktu review |
+| Pemeriksaan metode dan izin | Mencegah keputusan tim melampaui kewenangan | Pembimbing dan pemilik data dapat menilai tanggung jawab penggunaan | Pertanyaan izin diarahkan ke pihak yang berwenang |
+
+Benefit masih berupa hipotesis sampai solusi diuji. Sumber ARDC menekankan metadata, dependensi, provenance, dan lisensi untuk notebook; panduan Cal-ITP menganjurkan uji jalankan dari awal dan perhatian pada akses data. Rujukan ini mendukung pilihan praktik, bukan membuktikan dampak pada tim khusus ini. [ARDC — FAIR for Jupyter Notebooks](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/) · [Cal-ITP — Working with Jupyter notebooks](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html)
+
+## Analysis: barrier, risiko, dan evidence threshold
+
+| Barrier/risiko | Cara menguji | Respons jika terkonfirmasi |
 |---|---|---|
-| Dataset ternyata berbeda skema | Pemeriksaan kolom, tipe data, jumlah baris, dan sumber file | Hentikan penggabungan; dokumentasikan perbedaan |
-| Anggota tidak dapat menjalankan notebook | Uji oleh anggota lain pada lingkungan bersih | Tambahkan instruksi dan dependensi |
-| Tenggat terlalu ketat | Estimasi tugas dari setiap owner | Kurangi ruang lingkup analisis, bukan kontrol kualitas |
+| Beberapa file tampak sebagai versi terbaru | Bandingkan sumber, tanggal, skema, dan otoritas penerbit | Hentikan analisis pada file ambigu; dokumentasikan keputusan versi |
+| Notebook bergantung pada lingkungan pembuat | Minta anggota kedua mengikuti setup pada lingkungan yang disepakati | Catat error; revisi langkah atau dependensi sebelum menyebutnya dapat dijalankan ulang |
+| Bima tetap tidak dapat menafsirkan tabel | Minta Bima menjelaskan satu output dengan kata-katanya | Tambah definisi, satuan, atau konteks; jangan sekadar menambah kode |
+| Jadwal dua minggu tidak realistis | Minta tiap owner menilai kapasitas dan dependency | Kurangi ruang lingkup minimum atau ubah waktu review bersama |
+| Izin belum jelas | Periksa kebijakan institusi dan minta arahan pembimbing/pemilik data | Jangan unggah atau memproses data terbatas sampai ada persetujuan |
 
-Evidence threshold: klaim bahwa notebook dapat direproduksi hanya dibuat setelah anggota kedua berhasil menjalankan seluruh langkah dan mencatat versi data serta dependensi. Satu kali eksekusi oleh pembuat notebook belum cukup.
+**Evidence threshold:** klaim “berhasil direproduksi” baru dapat dibuat setelah anggota selain pembuat menjalankan notebook dari awal, dengan versi data dan lingkungan yang diketahui, tanpa langkah tersembunyi. Satu eksekusi oleh pembuat notebook hanya membuktikan bahwa notebook pernah berjalan pada lingkungan tersebut.
 
-## 6. Adaptasi komunikasi
+## Refleksi dan self-review
 
-Fasilitator memulai dengan pertanyaan terbuka: “Bagian proses mana yang paling menyita waktu dan seperti apa kondisi kerja yang akan membantu?” Setelah kebutuhan tiap person dirangkum, fasilitator menguji pemahaman dengan meminta anggota mengoreksi ringkasan tersebut. Jika kebutuhan berbeda, desired state disesuaikan tanpa memaksakan satu solusi teknis.
+Titik rawan pada draft awal adalah frasa **“desired state yang disepakati”** tanpa menunjukkan bagaimana kesepakatan dibentuk. Revisi ini memisahkan kebutuhan tiap peran dari rancangan fasilitator, menambah pertanyaan checking, dan membuat hasil dapat diuji. Kepekaan terhadap orang tampak saat beban penulis laporan tidak disamakan dengan kurangnya kemampuan teknis, dan koordinasi tidak disamakan dengan kontrol atas anggota.
 
-## 7. Refleksi
+| Aspek | Bukti target level 4 |
+|---|---|
+| Memetakan person dan current state | Kebutuhan, kendala, dan kewenangan dibedakan per peran. |
+| Mendengar dan memeriksa pemahaman | Pertanyaan terbuka, ringkasan balik, serta peluang koreksi ditulis eksplisit. |
+| Membangun desired state bernilai | Target terukur, ditautkan ke manfaat tiap person, dan diberi syarat izin serta kelayakan. |
+| Menguji asumsi dan batas klaim | Hipotesis dipisahkan dari hasil; ambang evidence untuk reproduksibilitas dijelaskan. |
 
-Pelajaran utama adalah memulai dari keadaan dan nilai yang diinginkan person, bukan langsung menjual fitur. Solusi baru kredibel ketika manfaatnya dapat ditautkan pada kebutuhan dan outcome yang dapat diuji.
-
-## 8. Evidence dan tindak lanjut
-
-- **Evidence simulasi:** peta person, tabel current–desired state, rantai feature–benefit–value–outcome, dan matriks risiko.
-- **Belum tersedia:** rekaman percakapan nyata, file dataset, dan hasil uji notebook.
-- **Tindak lanjut:** validasi kebutuhan dengan anggota tim sebenarnya; catat tanggal, peserta, persetujuan penggunaan kutipan, serta perubahan hasil.
+**Self-review target: 4/4.** Nilai resmi tetap bergantung pada rubrik dosen dan bukti latihan yang diminta.

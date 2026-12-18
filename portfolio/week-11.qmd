@@ -1,70 +1,98 @@
 ---
 title: "Multi-Person Negotiation Challenge"
+subtitle: "Mencari kesepakatan tanpa menghapus perbedaan"
+lang: id-ID
 week: 11
-status: "Draft simulasi — perlu validasi evidence nyata"
-self_score: "Belum dinilai"
+status: "Revisi — simulasi percakapan langsung telah dilakukan; narasi direkonstruksi, bukan verbatim"
+self_score: "Target revisi: 4/4; belum dinilai dosen"
 assessor_score: "Belum dinilai"
-description: "Memetakan stakeholder, kepentingan, pilihan, trade-off, dan kesepakatan lintas person."
+description: "Menganalisis posisi, kepentingan, kewenangan, opsi, trade-off, dissent, dan tindak lanjut lintas stakeholder."
 categories: [Portfolio, Communication]
 format:
   html:
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     number-sections: true
-    code-fold: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
 ---
 
-# Multi-Person Negotiation Challenge
+> **Batas evidence.** Negosiasi empat peran dilakukan sebagai simulasi percakapan langsung sesuai instruksi dosen. Narasi dan dialog adalah rekonstruksi untuk menjelaskan analisis, bukan kutipan verbatim atau bukti keputusan tim proyek nyata.
 
-> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
+## Isu bersama dan decision boundary
 
-## 1. Konteks dan batas simulasi
+Tim perlu menyepakati minimum standar notebook dan cara menangani data yang belum jelas izinnya. Isu ini menyentuh validitas analisis, aksesibilitas bagi penulis laporan, tenggat, dan integritas akademik. Tidak semua hal dapat diputuskan dengan kompromi: keputusan yang menyangkut izin atau etika harus dirujuk pada pembimbing/pemilik data yang berwenang.
 
-Tim proyek perlu menyepakati standar notebook dan batas penggunaan dataset. Simulasi ini menggambarkan negosiasi empat pihak dengan kebutuhan dan authority berbeda; tidak mewakili pertemuan nyata.
+## Stakeholder map: kepentingan, kuasa, dan risiko
 
-## 2. Stakeholder person map dan multi-state TAIDA
-
-| Stakeholder | Objective | Constraint | Authority | State yang diinginkan |
+| Stakeholder | Posisi awal | Interest di balik posisi | Constraint dan authority | Risiko jika tidak didengar |
 |---|---|---|---|---|
-| Rani, analis | Analisis valid dan efisien | Waktu dan kualitas data | Teknis pada pipeline | Dataset tervalidasi |
-| Bima, penulis | Hasil dapat dijelaskan | Pengalaman coding terbatas | Narasi laporan | Output konsisten dan terbaca |
-| Sinta, koordinator | Proyek selesai tepat waktu | Jadwal tim | Koordinasi prioritas | Tugas dan risiko transparan |
-| Dosen pembimbing | Integritas akademik | Aturan dan etika penelitian | Arahan/persetujuan akademik | Metode dan sumber data jelas |
+| Rani, analis | Menginginkan standar input dan notebook yang konsisten | Menghindari error akibat sumber, skema, atau environment berbeda | Dapat memvalidasi langkah teknis, tetapi tidak otomatis menyetujui hak akses data | Solusi terlihat rapi tetapi salah sumber atau sulit dijalankan |
+| Bima, penulis | Meminta output dan instruksi lebih sederhana | Dapat menjelaskan angka dan batas interpretasi tanpa menebak | Dapat meninjau keterbacaan dan pelaporan, bukan mengubah data secara sepihak | Output teknis tidak dapat dipakai secara bertanggung jawab |
+| Sinta, koordinator | Meminta scope dan tenggat yang stabil | Menjaga ketergantungan dan progres tim terlihat | Mengatur prioritas dan forum, tidak menggantikan consent anggota | Tenggat menjadi paksaan dan blocker terlambat muncul |
+| Dosen pembimbing/pemilik data | Meminta metode dan sumber terjelaskan | Menjaga validitas, etika, serta kepatuhan | Arahan atau persetujuan formal sesuai aturan | Tim berisiko memublikasikan atau menafsirkan data tanpa izin |
 
-TAIDA digunakan sebagai siklus: **Tracking** kebutuhan dan perubahan; **Analysis** kepentingan serta batas; **Imaging** opsi hasil; **Decision** memilih kesepakatan; **Action** menjalankan dan meninjau.
+**Common ground:** hasil perlu dapat ditelusuri, dijelaskan, selesai secara realistis, dan dibuat dalam batas izin yang benar. Common ground tidak berarti setiap pihak memiliki alasan atau kapasitas yang sama.
 
-## 3. Position–interest analysis
+## Position–interest dan pilihan negosiasi
 
-| Position (permintaan) | Interest (alasan di baliknya) |
+| Perbedaan posisi | Kepentingan yang dapat dipertemukan | Pertanyaan untuk menguji, bukan menebak |
+|---|---|---|
+| Rani ingin format teknis rinci; Bima ingin hasil sederhana | Keduanya memerlukan output yang konsisten dan dapat diverifikasi | “Detail mana yang dibutuhkan untuk mengulang analisis, dan mana yang perlu tampil dalam laporan?” |
+| Sinta ingin tenggat tetap; Rani mengkhawatirkan kualitas data | Tim memerlukan ritme kerja tanpa menyembunyikan risiko | “Apa milestone minimum yang dapat diuji sambil menunggu keputusan data?” |
+| Bima ingin klaim jelas; pembimbing perlu interpretasi berhati-hati | Pembaca perlu penjelasan tanpa klaim berlebih | “Bukti apa yang mendukung angka ini dan apa yang belum dapat disimpulkan?” |
+
+Pilihan yang dinegosiasikan:
+
+1. Menetapkan satu dataset baseline **setelah** sumber dan izin jelas.
+2. Menyimpan langkah lengkap dan definisi di notebook/README, lalu menyajikan output ringkas dengan catatan batas di laporan.
+3. Menguji alur kecil dari awal sebelum menambah analisis.
+4. Menaruh variabel tambahan yang belum terdefinisi di backlog, bukan menghapus dissent atau memaksakan interpretasi.
+5. Menunda penggunaan data yang kewenangannya belum jelas dan memakai contoh sintetis untuk pekerjaan setup.
+
+## Dialog negosiasi yang direkonstruksi
+
+| Momen | Versi percakapan simulasi | Makna dan respons fasilitator |
+|---|---|---|
+| Menyatakan posisi | Rani: “Kalau skema dan versi sumber berubah, notebook bisa memberikan hasil lain.” Bima: “Kalau hanya kode, saya tidak tahu angka mana yang dapat saya jelaskan.” | Pisahkan masalah reproducibility dari kebutuhan laporan; keduanya sah dan tidak saling membatalkan. |
+| Menemukan trade-off | Sinta: “Saya butuh batas scope agar progres dapat dipantau, tetapi saya tidak ingin tenggat menutup blocker data.” | Ubah “tenggat pasti” menjadi milestone dengan dependency dan jalur eskalasi. |
+| Merancang opsi | Bima: “Saya dapat mulai dari satu tabel contoh dan definisi kolom.” Rani: “Saya bersedia menguji satu alur minimum jika versi sumber dicatat.” | Tukar cakupan analisis luas untuk keluaran kecil yang lebih mudah diuji. |
+| Menentukan batas | Pembimbing/pemilik data: “Jangan gunakan data yang izinnya belum jelas.” | Batas akses tidak diputuskan lewat pemungutan suara. Tim menunggu otoritas tepat dan menyiapkan data sintetis sementara. |
+| Menguji kesepakatan | Fasilitator: “Apa bagian yang sudah disepakati, dan apa yang tetap menjadi dissent atau pertanyaan?” | Ringkas keputusan, catat dissent, sebut owner dan waktu peninjauan; jangan mengartikan diam sebagai persetujuan. |
+
+Dialog di atas menunjukkan pola negosiasi yang ditargetkan, bukan rekaman literal. Jika dipakai dalam refleksi setelah praktik, penulis perlu mencocokkan ringkasan dengan catatan latihan yang benar-benar dibuat.
+
+## Kesepakatan simulasi dan dissent
+
+**Kesepakatan kerja:** mulai dengan satu baseline yang sumber dan izinnya jelas; catat transformasi serta dependensi; sajikan tabel ringkas beserta definisi; lakukan uji dari awal oleh anggota kedua; tinjau hasil sebelum memperluas analisis.
+
+**Dissent yang dipertahankan:** Rani mungkin ingin mengeksplorasi variabel tambahan; Sinta ingin menjaga waktu; Bima memerlukan cukup konteks untuk menulis. Variabel tambahan tidak dianggap ditolak permanen. Variabel tersebut masuk backlog dengan syarat definisi, sumber, manfaat, dan biaya analisis ditinjau kembali.
+
+**Decision rule:**
+
+- Jika keputusan dapat dibalik dan tidak melanggar izin, pilih percobaan minimum lalu tinjau hasil.
+- Jika keputusan menyangkut privasi, izin, integritas, atau kewenangan akademik, tahan tindakan sampai pihak tepat memberi arahan.
+- Jika kebutuhan anggota tetap berbeda, catat dissent dan siapa terdampak sebelum menyatakan keputusan bersama.
+
+## Relationship review dan tindak lanjut
+
+Fasilitator menggunakan putaran bicara agar anggota nonteknis tidak hanya merespons setelah ahli teknis; merangkum posisi sebelum menilai; dan memberi kesempatan untuk mengoreksi ringkasan. Sesudah keputusan, tiap orang dapat menyatakan apakah ia memahami keputusan, bukan dipaksa menyetujuinya.
+
+Tindak lanjut simulasi: Sinta mencatat pilihan, owner, blocker, dan waktu review; Rani menandai dependency teknis; Bima memeriksa definisi output; pertanyaan izin dibawa ke pembimbing/pemilik data. Ini rencana tindak lanjut, bukan klaim bahwa file atau pertemuan tersebut telah dibuat.
+
+Praktik mendokumentasikan sumber/versi dan dependensi, lalu menguji notebook dari awal, sejalan dengan panduan [Cal-ITP Data Services](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html) dan rekomendasi [ARDC tentang notebook FAIR](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/). Rujukan ini mendukung standar bukti pada rencana, bukan membuktikan aksi simulasi telah terlaksana.
+
+## Refleksi dan self-review
+
+Negosiasi multi-person memerlukan lebih dari daftar kepentingan: perlu pembacaan authority, trade-off, dissent, dan akibat bagi orang yang berdaya lebih kecil. Kompromi pada format atau scope mungkin dapat diterima; kompromi pada izin data bukan jalan keluar. Kesepakatan dinilai sehat bila keputusan jelas, batas kewenangan dihormati, dan orang masih dapat mengajukan keberatan tanpa kehilangan tempat dalam tim.
+
+| Aspek | Bukti target level 4 |
 |---|---|
-| Rani meminta satu format data baku | Menghindari kesalahan pemrosesan |
-| Bima meminta tabel output sederhana | Memudahkan interpretasi dan penulisan |
-| Sinta meminta tenggat tetap | Menjaga koordinasi dan akuntabilitas |
-| Dosen meminta dokumentasi sumber | Menjaga keterlacakan dan integritas |
+| Analisis stakeholder | Posisi, interest, constraint, authority, dan risiko dibedakan. |
+| Negosiasi multi-person | Trade-off dibahas melalui pertanyaan dan beberapa opsi. |
+| Kesepakatan dan dissent | Decision rule membedakan hal yang dapat diuji dari hal yang harus disetujui otoritas. |
+| Relationship dan safeguard | Giliran bicara, checking, koreksi ringkasan, dan hak menyampaikan keberatan dibuat eksplisit. |
 
-Common ground: semua pihak membutuhkan hasil yang dapat dipercaya, dipahami, dan diselesaikan secara realistis.
-
-## 4. Opsi negosiasi
-
-1. Menggunakan satu dataset terverifikasi sebagai baseline.
-2. Memisahkan proses pembersihan data dari analisis utama.
-3. Menyediakan tabel ringkasan dengan definisi variabel.
-4. Menyimpan detail teknis dalam lampiran notebook.
-5. Melakukan review singkat pada setiap milestone.
-6. Menunda variabel yang belum memiliki sumber atau definisi jelas.
-
-Opsi dipilih berdasarkan validitas, beban kerja, keterbacaan, dan kewenangan—bukan semata-mata siapa yang paling dominan.
-
-## 5. Trade-off dan kesepakatan/dissent
-
-**Kesepakatan simulasi:** gunakan dataset baseline yang disetujui, dokumentasikan transformasi, sediakan output ringkas untuk laporan, dan lakukan uji reproduksibilitas oleh anggota kedua.
-
-**Dissent yang perlu dicatat:** analis mungkin menginginkan eksplorasi variabel lebih luas, sedangkan koordinator memprioritaskan ruang lingkup minimum. Dissent tidak dihapus; variabel tambahan masuk backlog dan hanya dikerjakan setelah baseline lolos pemeriksaan.
-
-## 6. Relationship review dan safeguard
-
-Fasilitator memberi kesempatan bicara secara bergiliran, merangkum pandangan sebelum menawarkan opsi, dan memeriksa apakah anggota merasa keberatannya tercatat. Keputusan teknis tidak menggantikan persetujuan akademik atau izin pemilik data. Jika ada ketidaksepakatan yang menyangkut etika atau legalitas data, pekerjaan terkait dihentikan sementara.
-
-## 7. Refleksi
-
-Negosiasi multi-person menuntut pemisahan posisi dari kepentingan. Kesepakatan yang sehat dapat memuat dissent, selama batas keputusan, penanggung jawab, dan mekanisme peninjauan dibuat jelas.
+**Self-review target: 4/4.** Nilai resmi ditentukan dosen menurut rubrik dan bukti yang diminta.

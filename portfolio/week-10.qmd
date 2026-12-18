@@ -1,68 +1,93 @@
 ---
 title: "Action & Agreement Challenge"
+subtitle: "Dari keinginan menjadi komitmen yang dapat diperiksa"
+lang: id-ID
 week: 10
-status: "Draft simulasi — perlu validasi evidence nyata"
-self_score: "Belum dinilai"
+status: "Revisi — simulasi percakapan langsung telah dilakukan; narasi direkonstruksi, bukan verbatim"
+self_score: "Target revisi: 4/4; belum dinilai dosen"
 assessor_score: "Belum dinilai"
-description: "Mengubah keinginan menjadi kesepakatan yang feasible, memiliki owner, tenggat, dan bukti tindakan."
+description: "Menyepakati aksi yang feasible, owner, waktu, definisi selesai, bukti, dan mekanisme penyesuaian."
 categories: [Portfolio, Communication]
 format:
   html:
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     number-sections: true
-    code-fold: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
 ---
 
-# Action & Agreement Challenge
+> **Batas evidence.** Skenario dan percakapan role-play disimulasikan secara langsung sesuai instruksi dosen. Bagian ini merangkum rekonstruksi latihan, bukan transkrip verbatim. Tenggat dan komitmen di bawah adalah rencana simulasi; tidak dinyatakan sebagai tindakan proyek yang telah selesai.
 
-> **Catatan integritas akademik:** dokumen ini menggunakan satu studi kasus simulatif yang konsisten untuk membantu menyusun portofolio. Simulasi bukan wawancara, percakapan, tindakan, rekaman, atau hasil nyata. Ganti/validasi bagian evidence sesuai kegiatan yang benar-benar dilakukan sebelum dikumpulkan.
+## Konteks dan tujuan
 
-## 1. Konteks dan batas simulasi
+Kasus berlanjut dari Week 09: Rani, Bima, dan Sinta ingin menyiapkan notebook analisis yang lebih mudah diperiksa dan dijalankan ulang. Dosen pembimbing memberi arahan, sedangkan izin penggunaan data dapat bergantung pada aturan institusi atau pemilik data. Fokus tantangan adalah mengubah desired state menjadi kesepakatan yang spesifik tanpa memaksakan kapasitas atau mengambil kewenangan pihak lain.
 
-Kasus berlanjut dari Week 09: tim mahasiswa ingin menyiapkan notebook analisis yang dapat dijalankan ulang. Ini adalah **simulasi**, bukan bukti bahwa rapat atau tindakan tersebut benar-benar terjadi.
+## Desire–action gap dan barrier map
 
-## 2. Desire–action gap dan barrier map
-
-| Person | Desire | Barrier | Pengaruh/authority |
+| Person | Desired state | Barrier yang dapat menghambat tindakan | Authority dan dukungan yang dibutuhkan |
 |---|---|---|---|
-| Rani (analis) | Dataset bersih dan notebook stabil | Format sumber berbeda; waktu terbatas | Dapat memvalidasi data dan notebook |
-| Bima (penulis) | Hasil mudah dijelaskan | Belum memahami struktur kode | Dapat memeriksa narasi dan tabel |
-| Sinta (koordinator) | Progres sesuai jadwal | Jadwal anggota berbeda | Dapat mengatur prioritas tim |
-| Dosen pembimbing | Metode dapat dipertanggungjawabkan | Belum melihat rancangan kontrol | Memberi arahan dan persetujuan akademik |
+| Rani, analis | Dataset sumber dan notebook siap diuji | Versi/skema data tidak jelas; waktu terbatas | Dapat memeriksa pipeline; perlu keputusan sumber dan aturan akses |
+| Bima, penulis | Dapat menjelaskan angka laporan | Struktur kode atau istilah belum familiar | Dapat memeriksa output; memerlukan definisi dan langkah yang dapat diikuti |
+| Sinta, koordinator | Progres dan blocker dapat dipantau | Kalender anggota berbeda; dependency belum terlihat | Dapat mengatur agenda dan prioritas, bukan menyetujui izin data |
+| Dosen pembimbing/pemilik data | Metode dan penggunaan data dapat dipertanggungjawabkan | Belum menerima pertanyaan, sumber, atau rincian akses | Memberi arahan/izin sesuai kewenangan; tim harus menunggu untuk hal yang memerlukan persetujuan |
 
-Kesenjangan utama bukan kurangnya keinginan, melainkan ketidakjelasan urutan kerja, waktu, dan definisi selesai.
+Kesenjangan utamanya adalah urutan kerja, definisi selesai, kapasitas, dan dependency—bukan kurangnya niat. Meminta komitmen tanpa menyelesaikan blocker akan menghasilkan persetujuan semu.
 
-## 3. Options dan trade-off
+## Opsi dan trade-off
 
-| Opsi | Keuntungan | Trade-off |
+| Opsi | Nilai | Risiko/biaya | Kapan layak dipilih |
+|---|---|---|---|
+| A. Menyelesaikan seluruh analisis sekaligus | Cakupan awal terlihat luas | Sulit diuji; perubahan data dapat merusak banyak bagian | Jika data, metode, dan kapasitas sudah stabil |
+| B. Membuat minimum reproducible notebook terlebih dahulu | Menguji satu alur kecil dari input sampai output | Cakupan analisis tambahan ditunda | Jika prioritasnya validitas dasar dan feedback cepat |
+| C. Membagi analisis menjadi beberapa cabang paralel | Dapat memanfaatkan keahlian berbeda | Integrasi, format, dan dependensi dapat berbeda | Jika kontrak data dan integrasi sudah ditentukan |
+
+**Pilihan simulasi: opsi B.** Alasannya: jalur minimum mengurangi risiko tim menulis interpretasi sebelum sumber dan eksekusi dipahami. Ini pilihan sementara; jika data belum diizinkan, tim beralih ke data sintetis dan mengurus izin sebelum memakai data sebenarnya.
+
+## Agreement: owner, definition of done, dan bukti
+
+Tenggat diukur relatif dari **Hari 0 (kesepakatan rencana)** agar dapat disesuaikan dengan kalender nyata.
+
+| Komitmen | Owner dan dukungan | Target simulasi | Definition of done | Evidence yang kelak bisa diperiksa |
+|---|---|---:|---|---|
+| Mengusulkan sumber data dan memeriksa izin | Rani; Sinta membantu melacak keputusan | Hari 2 | Sumber, versi, skema, pemilik, serta batas penggunaan diketahui; jika izin belum jelas, status tetap “tertunda” | Manifest sumber dan catatan keputusan/permintaan izin |
+| Menyiapkan kerangka notebook dan langkah setup | Rani; pembimbing memberi arahan metode jika diperlukan | Hari 4 | Urutan analisis, dependensi penting, input, output yang diharapkan, dan langkah menjalankan terdokumentasi | Notebook versi kerja dan README |
+| Meninjau penjelasan dan output | Bima | Hari 5 | Bima dapat menelusuri satu angka contoh dari sumber ke tabel output serta menyebutkan batasnya | Catatan review dan pertanyaan yang belum terjawab |
+| Uji silang dari awal | Bima sebagai penguji; Rani mendampingi tanpa mengambil alih langkah pertama | Hari 6 | Uji dimulai dari awal; error, lingkungan, versi data, dan hasil dicatat | Checklist uji dengan status lulus/gagal dan blocker |
+| Memperbarui progres dan meminta arahan | Sinta; dosen pembimbing sebagai pihak berwenang | Hari 7 | Keputusan, blocker, dan pertanyaan yang memerlukan arahan dipisahkan | Ringkasan progres dan tindak lanjut |
+
+Tenggat bersifat target diskusi, bukan ukuran loyalitas anggota. Jika owner menyatakan beban atau dependency tidak realistis, grup menegosiasikan scope atau tenggat sebelum mencatat komitmen.
+
+## Checking agreement dan dialog simulasi
+
+| Titik percakapan | Kalimat checking yang direkonstruksi | Mengapa diperlukan |
 |---|---|---|
-| A. Menyelesaikan seluruh analisis sekaligus | Cakupan luas | Risiko terlambat dan sulit diuji |
-| B. Membuat minimum reproducible notebook terlebih dahulu | Cepat diuji anggota lain | Analisis lanjutan ditunda |
-| C. Membagi notebook menjadi beberapa bagian paralel | Pekerjaan dapat berjalan bersamaan | Integrasi dan konsistensi lebih rumit |
+| Kapasitas | “Apakah Hari 2 masuk akal jika izin dan versi sumber belum pasti? Apa risiko yang kamu lihat?” | Menguji kelayakan, bukan mencari jawaban “iya”. |
+| Definition of done | “Bima, bukti apa yang cukup agar kamu dapat menelusuri satu angka tanpa harus memahami semua kode?” | Menghindari deliverable teknis yang tidak melayani kebutuhan penulis. |
+| Uji silang | “Saat Bima mencoba menjalankan notebook, apakah Rani akan menunggu hasilnya dulu sebelum membantu?” | Menjaga agar bantuan tidak menutupi hambatan yang sedang diuji. |
+| Authority | “Jika izin data belum jelas, siapa yang perlu memutuskan, dan apa yang bisa tim kerjakan sementara?” | Mencegah tim menganggap diam sebagai izin. |
 
-**Pilihan simulasi:** opsi B. Tim memprioritaskan satu alur kecil yang dapat dijalankan dari awal hingga akhir, kemudian memperluas analisis setelah validasi.
+Dalam percakapan simulasi, pilihan B diterima dengan syarat uji silang dilakukan sebelum analisis diperluas. Makna kesepakatan adalah “mulai dari satu alur yang bisa diperiksa,” bukan “semua anggota sudah menyetujui semua detail teknis.” Setiap owner berhak meminta revisi bila constraint berubah.
 
-## 4. Agreement
+## Monitoring, fallback, dan safeguards
 
-| Komitmen | Owner | Tenggat simulasi | Bukti penyelesaian |
-|---|---|---|---|
-| Menetapkan dataset dan mencatat sumber/versi | Rani | Hari 2 | File manifest dan pemeriksaan skema |
-| Menambahkan instruksi setup dan urutan eksekusi | Rani | Hari 4 | Notebook dengan instruksi |
-| Meninjau keterbacaan output dan narasi | Bima | Hari 5 | Catatan review |
-| Menguji notebook pada lingkungan anggota lain | Bima | Hari 6 | Checklist hasil uji |
-| Mengirim ringkasan progres untuk arahan | Sinta | Hari 7 | Ringkasan dan pertanyaan kepada pembimbing |
+Review dilakukan pada Hari 2, 5, dan 7 atau saat blocker muncul. Sinta mencatat **status tugas**, bukan menilai karakter anggota. Jika data terlambat, gunakan contoh sintetis untuk menguji alur notebook. Jika uji silang gagal, catat error lalu revisi satu dependency/langkah pada satu waktu. Jika izin data tidak tersedia, hentikan penggunaan data terkait; batas waktu tidak membenarkan pelanggaran akses.
 
-Agreement dinilai eksplisit karena menyebut tindakan, owner, tenggat, dan bukti. Tenggat merupakan contoh perencanaan simulatif dan harus disesuaikan dengan kalender proyek nyata.
+Action evidence hanya muncul setelah tindakan benar-benar terjadi. Untuk mengklaim tugas selesai, lampirkan artefak yang relevan, bukan sekadar pernyataan “sudah dikerjakan”. Belum ada commit, notebook yang teruji, atau notulen proyek nyata yang diklaim oleh simulasi ini.
 
-## 5. Action evidence dan review
+Praktik mendokumentasikan sumber/versi dan dependensi, lalu menguji notebook dari awal, sejalan dengan panduan [Cal-ITP Data Services](https://docs.calitp.org/data-infra/analytics_new_analysts/04-notebooks.html) dan rekomendasi [ARDC tentang notebook FAIR](https://ardc.edu.au/resource/fair-for-jupyter-notebooks-a-practical-guide/). Rujukan ini mendukung standar bukti pada rencana, bukan membuktikan aksi simulasi telah terlaksana.
 
-Belum ada action evidence aktual dalam simulasi tertulis ini. Bukti yang harus dikumpulkan ketika diterapkan: commit Git, manifest dataset, notebook yang telah diuji, catatan review, dan ringkasan keputusan. Review dilakukan setelah setiap milestone untuk memeriksa hambatan dan memperbarui tenggat.
+## Refleksi dan self-review
 
-## 6. Jika kesepakatan tidak tercapai
+Kesepakatan yang kuat mengurangi ambiguitas dan memberi ruang untuk mengatakan “belum feasible”. Penambahan owner saja belum cukup; setiap item juga memerlukan definisi selesai, bukti, dependency, dan fallback. Batas kewenangan membuat kecepatan proyek tunduk pada izin data, bukan sebaliknya.
 
-Jika anggota tidak menyetujui tenggat, fasilitator meminta alasan dan kapasitas yang tersedia, lalu menawarkan pengurangan ruang lingkup atau pertukaran tugas. Jika isu menyangkut izin penggunaan dataset, keputusan ditunda sampai otoritas yang tepat memberi persetujuan.
+| Aspek | Bukti target level 4 |
+|---|---|
+| Mengubah desire menjadi aksi | Setiap aksi memiliki owner dan horizon waktu yang jelas. |
+| Membuat komitmen terukur | Definition of done dan evidence berbeda dari sekadar aktivitas. |
+| Menjaga feasibility | Checking kapasitas, dependency, revisi scope, dan fallback direncanakan. |
+| Menjaga integritas relasi dan kewenangan | Persetujuan tidak dipaksa; isu izin dieskalasikan pada pihak tepat. |
 
-## 7. Refleksi
-
-Kesepakatan yang baik bukan pernyataan “akan dikerjakan”, melainkan komitmen yang dapat diamati. Kejelasan authority juga penting: tim tidak boleh menganggap dirinya berwenang menyetujui penggunaan data yang memerlukan izin pihak lain.
+**Self-review target: 4/4.** Nilai resmi ditentukan dosen sesuai rubrik dan bukti yang diminta.

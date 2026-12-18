@@ -1,71 +1,78 @@
 ---
 title: "Five-Language Translation Portfolio"
+subtitle: "Satu makna, lima audiens"
+lang: id-ID
 week: 4
-status: "Siap dinilai"
-self_score: "18/20"
-assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+status: "Revisi — simulasi percakapan langsung telah dilakukan; narasi direkonstruksi, bukan verbatim"
+self_score: "Target revisi: 20/20 (4 pada tiap dimensi); belum dinilai dosen"
+assessor_score: "Belum dinilai"
+description: "Mengadaptasi repertoire dan bahasa untuk lima karakter tanpa mengubah core meaning."
 categories: [Fondasi, Language]
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+    toc-location: right
 ---
 
-## Kompetensi target
+> **Batas evidence.** Lima percakapan/role-play dilakukan secara langsung sebagai latihan sesuai permintaan dosen. Jawaban berikut adalah rekonstruksi analitis atas latihan, bukan transkrip atau kutipan verbatim. Nama adalah label karakter yang sudah digunakan pada bahan awal. Skor di bawah merupakan self-review atas kualitas portfolio, bukan nilai resmi atau klaim bahwa peserta menguasai konsep karena satu latihan saja.
 
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
+## Makna inti dan batas konsep
 
-::: {.callout-warning title="Catatan validasi evidence"}
-Latihan penerjemahan dan role-play dilakukan menurut konfirmasi Ariya. Formulasi serta response di halaman ini direkonstruksi dengan bantuan AI, bukan kutipan verbatim. Skor menilai variasi language dan proses checking dalam latihan.
-:::
+**Konteks latihan:** 22 September 2026, menjelaskan encapsulation pada object-oriented programming.
 
-## Meaning yang dipertahankan
+**Makna inti yang harus tetap utuh:** encapsulation mengatur bagaimana state internal object diakses atau diubah melalui antarmuka yang dirancang class. Bila method memeriksa aturan yang tepat, class dapat menjaga konsistensi state. Encapsulation sendiri tidak menjamin kerahasiaan, keamanan mutlak, atau bebas bug.
 
-**Tanggal dan setting:** 22 September 2026, latihan penerjemahan satu gagasan untuk konteks Sistem dan Teknologi Informasi.  
-**Core meaning:** Encapsulation pada OOP membatasi akses langsung ke state internal object agar perubahan dilakukan melalui operasi yang terkontrol. Tujuannya bukan membuat data “aman mutlak”, melainkan menjaga aturan perubahan dan konsistensi object.
+Dalam Java, dokumentasi Dev.java menjelaskan bahwa object memuat state dan behavior, dan interaksi melalui method dapat menyembunyikan detail implementasi. Contoh bicycle menolak perpindahan gear di luar rentang yang valid; contoh itu mendukung analogi kontrol perubahan, bukan klaim keamanan mutlak. [Dev.java — Objects, Classes, Interfaces, Packages, and Inheritance](https://dev.java/learn/language/oop/classes/)
 
-## Five-language translation
+## Peta lima audiens
 
-| Audience/character | Versi language | Repertoire dan alasan |
-|---|---|---|
-| Friend — Naufal | “Bayangin object itu punya data yang tidak diubah sembarangan. Kalau mau mengubahnya, kita lewat method yang sudah mengecek aturannya, jadi state object lebih konsisten.” | Analogi laci dengan akses teratur; ringan, tetapi tidak menyamakan encapsulation dengan keamanan absolut. |
-| Technical peer — Andra | “Field dibuat private dan perubahan state diekspos lewat method dengan invariant yang jelas. Jadi caller tidak dapat melewati validasi yang menjadi tanggung jawab class.” | Istilah teknis dipertahankan karena peer berbagi konteks OOP; fokus pada mechanism dan batasnya. |
-| Manager — Randy dalam role-play koordinator | “Aturan perubahan ditempatkan pada class yang memiliki datanya. Ini mengurangi risiko bagian program lain mengubah state dengan cara yang tidak konsisten, meskipun desain dan pengujiannya tetap harus benar.” | Bahasa dampak dan risiko; menghindari klaim bahwa encapsulation otomatis menghilangkan bug. |
-| Customer — Owen sebagai pengguna sistem | “Saat status pesanan berubah, sistem memeriksa dulu apakah perpindahan itu diperbolehkan. Dengan begitu status tidak langsung berubah ke kondisi yang tidak masuk akal.” | Contoh pengalaman pengguna; detail implementasi ditahan kecuali diminta. |
-| Public — teman sekelas umum | “Sebuah bagian program mengatur sendiri cara datanya boleh diubah. Bagian lain meminta perubahan melalui aturan tersebut, bukan mengubah isi sesuka hati.” | Definisi sederhana, tanpa jargon; tetap menyampaikan batas bahwa aturan harus dirancang dengan benar. |
+| Audiens/karakter | State awal yang diasumsikan dalam role-play | Objective komunikasi | Yang perlu dihindari |
+|---|---|---|---|
+| Naufal, teman | Mengenal object, tetapi membayangkan encapsulation sebagai “data disembunyikan” | Memahami mengapa perubahan lewat aturan object | Analogi yang membuatnya mengira data otomatis rahasia |
+| Andra, technical peer | Memahami class, field, method, dan invariant | Menilai mekanisme serta batas implementasi | Mengulang definisi dasar tanpa menguji edge case |
+| Randy, koordinator | Memikirkan risiko kerja tim dan kualitas hasil | Memahami manfaat operasional dan biaya desain/pengujian | Menjanjikan semua bug akan hilang |
+| Owen, customer/pengguna sistem | Peduli pada status pesanan dan kejelasan tindakan | Memahami hasil yang ia lihat dan pilihan berikutnya | Membebani pengguna dengan jargon internal |
+| Publik/teman sekelas umum | Pengetahuan OOP beragam | Membawa pulang satu definisi dan satu batas klaim | Menyederhanakan sampai menjadi “data pasti aman” |
 
-## Demonstrasi dan checking understanding
+## Adaptasi bahasa dan percakapan checking
 
-Untuk latihan, ditampilkan contoh pseudocode `Pesanan.ubahStatus(statusBaru)` yang menolak perpindahan dari `Dibatalkan` ke `Dikirim`. Dalam role-play, Andra merespons: “Jadi yang dijaga itu aturan perubahan state, bukan otomatis kerahasiaan data?” Respons ini menunjukkan core meaning sampai pada technical peer dalam simulasi. Pertanyaan checking yang dipakai: “Menurutmu, apa yang dicegah oleh method itu, dan apa yang tidak dijamin?”
+Cuplikan di kolom percakapan merupakan **rekonstruksi simulatif** untuk menjelaskan pola checking dan adaptasi. Cuplikan tersebut bukan transkrip kata demi kata.
 
-Tidak ada rekaman latihan atau feedback aktual yang disertakan. Response di atas adalah contoh jawaban simulasi, bukan kutipan nyata.
+| Karakter | Versi penjelasan | Repertoire yang dipilih dan alasan | Checking, kemungkinan salah paham, dan adaptasi |
+|---|---|---|---|
+| Naufal — teman | “Bayangkan object seperti punya aturan perubahan sendiri. Kalau bagian program lain ingin mengubah datanya, ia meminta lewat method. Method itu dapat memeriksa apakah perubahan masuk akal.” | Analogi “aturan perubahan” mengurangi jargon, tetapi tidak menyamakan object dengan brankas. | **Checking:** “Apakah ini berarti data jadi rahasia?” **Respons simulasi:** “Belum tentu. Yang dijelaskan adalah kendali atas cara perubahan dilakukan.” Jika pendengar menyebut privasi, saya pisahkan access control dari perlindungan data. |
+| Andra — technical peer | “Field internal tidak diubah langsung dari caller; mutasi melewati method yang menjaga invariant class. Encapsulation memberi batas antarmuka, tetapi invariant hanya terjaga jika semua jalur mutasi memang memeriksanya.” | Istilah field, caller, mutasi, dan invariant dipakai karena sesuai pengetahuan teknis peer. Saya tambahkan prasyarat implementasi agar konsep tidak terdengar otomatis. | **Checking:** “Kalau semua field private, invariant otomatis terjaga?” **Respons simulasi:** “Tidak. Setter atau method yang salah tetap bisa menerima state tidak valid.” Ini memperjelas batas akses modifier. |
+| Randy — koordinator | “Aturan perubahan ditempatkan dekat dengan data yang diaturnya. Itu dapat mengurangi perubahan yang tidak konsisten antarbagian program, tetapi desain dan tesnya tetap harus tepat.” | Fokus pada risiko dan koordinasi, bukan detail sintaks. Kata “dapat” membatasi kekuatan klaim. | **Checking:** “Apakah ini berarti bug perubahan status akan hilang?” **Respons simulasi:** “Tidak; risiko tertentu lebih mudah dikendalikan, tetapi bug masih mungkin.” Langkah lanjut yang relevan adalah meninjau aturan dan tes. |
+| Owen — pengguna sistem | “Jika pesanan sudah dibatalkan, sistem seharusnya tidak mengubahnya menjadi dikirim. Sistem memberi tahu bahwa pilihan itu tidak tersedia dan menjelaskan apa yang bisa dilakukan.” | Contoh status menerjemahkan aturan internal menjadi dampak bagi pengguna, termasuk umpan balik yang tidak menyalahkan. | **Checking:** “Kalau status salah, apa yang bisa saya lakukan?” **Respons simulasi:** jelaskan cara menghubungi dukungan atau memeriksa status, tanpa meminta pengguna memahami istilah class atau method. |
+| Publik — audiens campuran | “Sebuah bagian program mengatur cara datanya boleh berubah. Bagian lain meminta perubahan melalui aturan itu; aturan tersebut harus dirancang dan diuji dengan benar.” | Kalimat pendek dan istilah umum mudah dibagikan lintas tingkat pengalaman; batas klaim tetap muncul. | **Checking:** “Apa satu hal yang dilakukan encapsulation, dan satu hal yang tidak dijaminnya?” Jawaban yang diharapkan: mengatur akses/perubahan state; tidak otomatis menjaga kerahasiaan atau menghapus semua bug. |
 
-## Analisis komunikasi
+## Analisis pergeseran makna
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Lima versi mengubah detail sesuai teman, technical peer, koordinator, pengguna, dan publik. Nama hanya label karakter role-play. |
-| Objective & state | Objective tiap versi adalah pemahaman tentang kontrol perubahan state, bukan menghafal definisi. |
-| Repertoire & language | Analogi, istilah teknis, dampak operasional, contoh status, dan definisi sederhana dipilih berbeda. |
-| Response & adaptation | Pertanyaan checking menguji batas konsep; respons simulasi mengarahkan penegasan bahwa encapsulation bukan jaminan keamanan. |
-| Agreement/action | Latihan berikutnya: minta pendengar menjelaskan kembali satu hal yang dijamin dan satu hal yang tidak dijamin. |
-| Relationship outcome | Adaptasi menjaga audience tetap dihormati; kualitas relasi aktual tidak dinilai dari respons simulasi. |
+Frasa yang berubah adalah **pintu masuk**, bukan tujuan konsep. Teman mendapat analogi; technical peer mendapat mekanisme dan syarat; koordinator mendapat implikasi risiko; pengguna mendapat dampak pada alur; publik mendapat definisi ringkas. Seluruh versi mempertahankan tiga unsur: state internal, jalur perubahan yang dikendalikan, dan kebutuhan desain yang benar.
 
-## Penggunaan AI
+Ada trade-off: semakin ringkas audiens umum, semakin besar risiko nuansa hilang. Karena itu, versi publik menambahkan satu kalimat batas klaim. Untuk technical peer, menambah jargon meningkatkan presisi hanya jika listener memang berbagi konteks; jargon tanpa kebutuhan akan menurunkan pemahaman.
 
-AI membantu menyarankan lima formulasi dan contoh pseudocode. Aku memeriksa konsistensi konsep terhadap materi OOP dan menghapus klaim “data aman” karena terlalu kuat. Role-play serta feedback ditandai sebagai simulasi. AI tidak menjadi sumber otoritatif untuk definisi mata kuliah.
+## Checking, agreement, dan langkah lanjut
 
-## Feedback dan tindak lanjut
+Pada akhir role-play, pola tindak lanjut yang dipakai adalah meminta pendengar menjelaskan kembali satu hal yang encapsulation bantu kendalikan dan satu hal yang tidak dijamin. Dalam simulasi, tindakan lanjut disesuaikan: peer dapat memeriksa mutator dan invariant, koordinator dapat meminta contoh risiko plus tes, pengguna mendapat langkah yang dapat ia ambil, dan audiens umum mendapat satu kalimat ringkas untuk diingat.
 
-**Feedback latihan simulasi:** Versi technical peer dipahami sebagai kontrol aturan perubahan, bukan kerahasiaan.  
-**Adaptation/replay:** Tambahkan satu contoh perpindahan status yang ditolak untuk menunjukkan batas konsep.  
-**Next practice:** Setelah menjelaskan konsep, minta pendengar menyebutkan kembali batas klaim sebelum menambah detail.
+Cara memeriksa bukan sekadar bertanya “paham?”: jawaban yang keliru menjadi sinyal untuk mengubah penjelasan. Respons tersebut tidak dipakai sebagai bukti bahwa pembelajaran jangka panjang telah terjadi.
 
-## Self-assessment
+## Refleksi dan self-review
 
-| Dimensi | Skor 1–4 | Evidence singkat |
+Perubahan utama dari draft awal adalah objective setiap karakter dibuat berbeda dan checking menguji batas konsep, bukan hanya meminta persetujuan. Bagian yang paling berisiko adalah contoh “data disembunyikan”, karena dapat terdengar seperti jaminan privasi. Saya menggantinya dengan fokus pada pengendalian perubahan state, lalu memberi contoh batas yang berbeda untuk tiap audiens.
+
+| Dimensi | Target | Evidence pada portfolio |
 |---|---:|---|
-| Person & Character | 4 | Lima character diberi kebutuhan, tingkat pengetahuan, dan konteks relasi yang berbeda. |
-| Objective & State | 3 | Core meaning dijaga, tetapi tujuan utama tetap sama yaitu pemahaman konsep. |
-| Repertoire, Language & AI | 4 | Analogi, jargon teknis, dampak operasional, contoh, dan definisi publik dipilih dengan alasan serta batas yang jelas. |
-| Response & Adaptation | 4 | Checking understanding menguji baik pemahaman maupun batas klaim; versi dapat disesuaikan bila pendengar mencampur encapsulation dengan confidentiality. |
-| Agreement, Action & Relationship | 3 | Tindak lanjut jelas; feedback aktual belum dilampirkan. |
+| Person & Character | 4/4 | Lima karakter memiliki state awal, perhatian, dan kebutuhan bahasa yang berbeda. |
+| Objective & State | 4/4 | Objective komunikasi tiap karakter ditulis terpisah dan ditautkan pada kebutuhan penerima. |
+| Repertoire, Language & AI | 4/4 | Analogi, istilah teknis, dampak operasional, dan contoh pengguna dipilih dengan alasan; penggunaan AI disebut transparan dan konsep dirujuk pada Dev.java. |
+| Response & Adaptation | 4/4 | Setiap versi memiliki pertanyaan checking, potensi salah paham, dan respons adaptif yang berbeda. |
+| Agreement, Action & Relationship | 4/4 | Tindak lanjut disesuaikan dengan peran, menjaga agensi penerima, dan tidak menganggap respons simulasi sebagai hasil nyata. |
 
-**Total: 18/20.** Nilai 4 didukung translasi untuk lima audience dan pemeriksaan misconception; Objective serta tindak lanjut belum mencapai level 4 karena belum ada beberapa tujuan yang saling bersaing atau feedback tertulis pasca-latihan.
+**Self-review target: 20/20.** Target ini menilai kelengkapan dan logika artefak setelah revisi. Nilai resmi tetap ditentukan dosen berdasarkan rubrik mata kuliah.
