@@ -166,3 +166,91 @@ Saya menilai komunikasi dalam simulasi ini cukup efektif dalam membangun keterbu
 ---
 
 **Pernyataan integritas:** Laporan ini disusun dari percakapan simulasi dan refleksi yang tersedia. Bagian kronologi merupakan ringkasan alur; kutipan langsung hanya digunakan pada bagian yang ditandai sebagai kutipan. Skor merupakan estimasi berbantuan AI dan memerlukan moderasi pengajar.
+
+# E. Addendum: simulasi AI lanjutan, 17 Desember 2026
+
+## E.1 Tujuan dan batas bukti
+
+Addendum ini mencatat satu latihan ulang berbentuk role-play teks bersama AI. AI berperan sebagai Cyntia; Ariya berperan sebagai teman satu kelompok yang menanggapi kendala. Dialog ini merupakan simulasi yang dilakukan di chat AI, bukan percakapan dengan Cyntia nyata, bukan bukti bahwa rapat atau revisi kelompok benar-benar berlangsung, dan bukan hasil penilaian resmi. Tujuannya adalah mendemonstrasikan penyesuaian komunikasi ketika informasi dan ketersediaan anggota berubah.
+
+## E.2 Transkrip simulasi
+
+### Giliran 1 — konteks dan penggalian kebutuhan
+
+**AI sebagai Cyntia:** “Tenggat tugas kelompok tinggal 48 jam. Aku merasa pembagian kerja kurang adil karena bagian analisis yang kupegang sulit, dan usulanku membagi tugas berdasarkan penguasaan topik kurang dipertimbangkan. Aku juga khawatir kalau mengajukan keberatan, teman-teman menganggapku tidak bertanggung jawab.”
+
+**Ariya:** “Cyntia, kedengarannya kamu sedang terbebani oleh bagian analisis sekaligus khawatir dianggap tidak bertanggung jawab kalau bicara. Wajar kalau itu membuatmu ragu. Menyampaikan bahwa pembagian terasa kurang adil bisa menjadi langkah untuk membantu kelompok menyelesaikan tugas dengan baik. Bagian analisis mana yang paling berat, dan apa yang sudah kamu coba sampaikan kepada teman-teman?”
+
+**AI sebagai Cyntia:** “Yang paling berat itu menghubungkan angka hasil analisis dengan kesimpulan. Aku sudah merapikan tabel, tapi belum yakin interpretasinya tepat. Aku pernah mengusulkan pembagian ulang berdasarkan penguasaan topik, tapi dijawab bahwa pembagian sudah ditetapkan. Aku bisa meluangkan sekitar 2–3 jam untuk revisi. Aku butuh seseorang mengecek alur pikirku, bukan mengambil alih pekerjaanku.”
+
+### Giliran 2 — menawarkan bantuan yang terbatas
+
+**Ariya:** “Terima kasih sudah menjelaskan, Cyntia. Kamu sudah merapikan tabel, jadi kita bisa fokus mengecek apakah kesimpulanmu benar-benar mengikuti angka. Aku bisa bantu menelaah alurnya: kirim tujuan analisis, bagian tabel yang relevan, dan draf interpretasimu. Kita lihat bersama apa yang ditunjukkan angka, apa maknanya, dan apakah ada klaim yang belum cukup didukung. Kamu tetap memegang penulisannya; aku akan memberi pertanyaan dan menandai bagian yang perlu diperiksa.
+
+Dengan waktu 2–3 jam yang kamu punya, kita bisa mulai dari hasil yang paling penting. Untuk meminta masukan kelompok, kamu bisa bertanya: ‘Aku sudah merapikan tabel dan sedang memeriksa interpretasinya. Apakah ada yang bisa mengecek apakah hubungan antara angka dan kesimpulan ini sudah masuk akal?’ Aku belum tahu ketersediaan mereka, jadi kita perlu menanyakannya dulu.”
+
+### Giliran 3 — informasi baru: angka tidak cocok
+
+**AI sebagai Cyntia:** “Aku bisa mengirim tabel dan draf interpretasi. Tapi saat mengecek lagi, aku melihat satu angka di tabel ringkasan berbeda dari file sumber. Kalau kita menunda kesimpulan sampai angka itu diperiksa, aku khawatir waktunya tidak cukup. Menurutmu, apa yang sebaiknya kita lakukan?”
+
+**Ariya:** “Wajar kamu khawatir soal waktu, Cyntia. Tandai angka itu sebagai belum terverifikasi, lalu cocokkan langsung dengan file sumber: periksa baris data, rumus, filter, satuan, dan pembulatannya. Sambil mengeceknya, kamu bisa melanjutkan bagian draf yang tidak bergantung pada angka tersebut.
+
+Kita juga perlu tahu apakah selisih itu mengubah kesimpulan utama. Kamu bisa meminta bantuan kelompok dengan pertanyaan spesifik: ‘Angka ringkasan ini berbeda dari file sumber. Apakah ada yang bisa membantu mencocokkan datanya dan rumusnya?’ Tunggu konfirmasi sebelum mengandalkan bantuan mereka.
+
+Kalau angkanya belum bisa dipastikan, jangan sajikan sebagai fakta yang sudah terverifikasi. Batasi kesimpulan pada temuan yang didukung angka pasti, lalu jelaskan bahwa bagian terkait masih perlu diperiksa. Kirim tabel, sumber angkanya, dan drafmu; aku bisa bantu menelusuri apakah interpretasinya tetap didukung data.”
+
+### Giliran 4 — menyesuaikan rencana setelah pemeriksaan
+
+**AI sebagai Cyntia:** “Aku mencocokkan file sumber: selisihnya muncul karena tabel ringkasan memakai filter yang tidak ada di catatan analisis. Kesimpulan awal jadi kurang kuat. Satu anggota mungkin bisa meninjau datanya pukul 20.30 selama sekitar 20 menit, tapi belum pasti. Dengan tenggat yang tinggal 48 jam, bagaimana kita menentukan bagian yang perlu dikoreksi dan langkah berikutnya?”
+
+**Ariya:** “Bagus kamu sudah menemukan penyebab selisihnya, Cyntia. Sekarang kita perlu memastikan filter yang seharusnya dipakai, lalu memetakan dampaknya sebelum memperbarui kesimpulan.
+
+1. Cocokkan filter pada tabel dengan instruksi tugas, metode yang disepakati, dan tujuan analisis. Kalau aturan filternya belum jelas, minta kelompok menyepakatinya dan catat alasannya.
+2. Hitung ulang ringkasan memakai filter yang sudah dipastikan. Bandingkan hasil lama dan baru, lalu tandai bagian yang bergantung pada angka berubah: tabel, grafik, interpretasi, dan kesimpulan. Bagian yang tidak terdampak bisa tetap dikerjakan.
+3. Minta konfirmasi anggota yang mungkin meninjau pukul 20.30. Siapkan bahan singkat untuk 20 menit itu: aturan filter, sumber data, hasil lama dan baru, serta pertanyaan apakah kesimpulan masih didukung. Karena kehadirannya belum pasti, lanjutkan pemeriksaan sendiri sambil menunggu konfirmasi.
+4. Sesuaikan klaim dengan hasil yang sudah diverifikasi. Jika kesimpulan awal tak lagi cukup kuat, persempit kesimpulannya agar sesuai dengan bukti.
+
+Sampaikan temuan ini ke kelompok sekarang supaya semua orang memakai angka dan aturan yang sama. Kalau kamu kirim catatan metode, hasil sebelum dan sesudah, serta draf interpretasi, aku bisa bantu menandai bagian mana yang terdampak.”
+
+### Giliran 5 — membatasi komitmen yang belum disepakati
+
+**AI sebagai Cyntia:** “Aku sudah cek instruksi tugas. Filter memang harus mengecualikan kasus yang datanya belum lengkap. Setelah memakai filter itu, ringkasan cocok dengan sumber; temuan utamanya masih ada, tetapi kekuatannya lebih kecil dari yang kutulis semula. Anggota kelompok tadi memastikan bisa meninjau pukul 20.30 selama 20 menit. Aku perlu sekitar 45 menit untuk revisi. Bisakah kita sepakati langkah dan batas waktunya?”
+
+**Ariya:** “Bisa. Karena satu anggota sudah mengonfirmasi waktu pukul 20.30, kita jadikan itu pemeriksaan terarah, lalu sisakan waktu untuk revisimu:
+
+- **Sebelum 20.30:** kirim kepadanya kriteria pengecualian kasus, angka ringkasan yang sudah cocok dengan sumber, serta kesimpulan awal dan bagian yang menurutmu terlalu kuat.
+- **20.30–20.50:** minta ia memeriksa apakah filternya diterapkan konsisten, ringkasannya cocok, dan kesimpulan sesuai dengan hasil yang lebih lemah.
+- **20.50–21.35:** gunakan 45 menit untuk memperbarui tabel, interpretasi, kesimpulan, dan bagian lain yang mengutip temuan tersebut. Biarkan bagian yang tidak terdampak tetap berjalan.
+- **Pukul 21.35:** bagikan versi revisi ke kelompok dan minta koreksi faktual pada bagian terdampak paling lambat 24 jam sebelum tenggat. Kita jangan menganggap tidak adanya balasan sebagai persetujuan.
+- **Enam jam sebelum tenggat:** lakukan pemeriksaan akhir agar angka, grafik, dan narasi konsisten, serta kesimpulan tidak melebih-lebihkan temuan.
+
+Kalau kamu kirim draf revisi dan angka ringkasannya, aku bisa bantu memeriksa apakah kesimpulan sudah sepadan dengan hasil yang baru.”
+
+### Giliran 6 — mengoreksi jadwal sepihak
+
+**AI sebagai Cyntia:** “Rencana itu membantu, tapi aku belum yakin revisiku selesai pukul 21.35. Anggota yang akan meninjau juga baru memastikan waktu 20 menit, belum menyetujui batas koreksi 24 jam sebelumnya. Bagaimana kita menetapkan checkpoint tanpa membuat tenggat sepihak?”
+
+**Ariya:** “Benar, Cyntia. Kita tetapkan dulu hanya waktu yang sudah disepakati: peninjauan pukul 20.30 selama 20 menit. Aku tidak akan menetapkan batas koreksi untuk kelompok atau memastikan revisimu selesai pukul 21.35 tanpa bertanya.
+
+Saat peninjauan, kita cek filter, angka ringkasan, dan apakah kesimpulan sudah sesuai dengan hasil. Setelah itu, kamu bisa memperkirakan durasi revisi yang tersisa, lalu kita tanyakan kepada kelompok kapan mereka sanggup meninjau versi terbaru dan kapan perlu mengunci isi agar tetap ada waktu untuk pemeriksaan akhir. Sambil menunggu kesepakatan itu, tandai bagian yang terdampak dan lanjutkan revisi sesuai waktumu.”
+
+**AI sebagai Cyntia:** “Setuju. Kita pegang dulu waktu pemeriksaan yang sudah dikonfirmasi. Setelah itu aku akan memperkirakan waktu revisi yang kubutuhkan dan meminta kelompok menyepakati batas tinjau serta waktu mengunci isi. Rasanya lebih adil karena aku tetap bertanggung jawab atas bagianku, tetapi tidak perlu menebak ketersediaan orang lain.”
+
+## E.3 Pemetaan bukti ke enam dimensi
+
+| Dimensi | Penunjuk dalam simulasi | Batas bukti |
+|---|---|---|
+| Tujuan dan konteks | Giliran 1 mengakui tenggat 48 jam, kekhawatiran relasi, keadilan pembagian, dan kebutuhan menyelesaikan analisis. | Tujuan dan tenggat merupakan kondisi skenario. |
+| Persepsi dan validasi | Giliran 1 merangkum beban dan kekhawatiran Cyntia lalu bertanya bagian sulit serta upaya sebelumnya; giliran 2 menerima penjelasan baru tanpa menyalahkan. | Respons Cyntia dihasilkan oleh AI dalam role-play. |
+| Pemilihan dan urutan repertoar | Giliran 2 menawarkan telaah alur tanpa mengambil alih; giliran 3 mengusulkan verifikasi sumber dan memisahkan bagian draf yang tidak terdampak. | Tidak ada analisis dataset nyata yang dilakukan dalam simulasi. |
+| Eksekusi jelas, peduli, dan konsisten | Ariya menyebut bahan yang dibutuhkan, tujuan telaah, dan batas bantuan; giliran 6 mengoreksi tenggat yang belum disepakati. | Rencana waktu selain sesi 20 menit belum menjadi komitmen nyata kelompok. |
+| Evaluasi dan adaptasi | Giliran 3–6 menanggapi angka berbeda, menemukan penyebab filter, menyesuaikan kesimpulan, lalu membatasi rencana pada waktu yang dikonfirmasi. | Temuan filter dan perubahan ringkasan merupakan perkembangan cerita simulasi, bukan hasil pemeriksaan data nyata. |
+| Refleksi dan pembelajaran | Refleksi Ariya setelah role-play: “Pelajaran utamanya: tetapkan langkah berdasarkan fakta dan komitmen yang sudah dikonfirmasi. Periksa data yang meragukan, sesuaikan kesimpulan dengan hasilnya, dan sepakati tenggat bersama—jangan menganggap waktu atau bantuan orang lain sudah tersedia.” | Transfer ke situasi lain masih berupa pelajaran yang dirumuskan, belum demonstrasi di konteks kedua. |
+
+## E.4 Refleksi addendum
+
+Simulasi lanjutan ini memperlihatkan perubahan pendekatan ketika informasi baru muncul. Pada awalnya saya menawarkan bantuan dan menyusun jadwal yang cukup rinci. Setelah Cyntia menyatakan bahwa batas revisi belum disepakati, saya mengoreksi rencana tersebut: hanya waktu peninjauan 20 menit yang diperlakukan sebagai komitmen, sedangkan waktu revisi dan tinjauan kelompok perlu dikonfirmasi bersama.
+
+Pelajaran utama saya adalah memisahkan fakta, asumsi, dan komitmen; memeriksa data sebelum mempertahankan kesimpulan; serta membuat rencana yang menyesuaikan kapasitas orang yang terlibat. Simulasi ini menunjukkan demonstrasi komunikasi dalam role-play AI, bukan keberhasilan penyelesaian tugas kelompok atau perubahan perilaku Cyntia di dunia nyata.
+
+**Catatan penilaian:** addendum ini menambah bukti simulasi untuk ditinjau pengajar. Skor resmi sesi tidak diubah di dalam laporan ini; penetapan skor tetap mengikuti rubrik dan keputusan dosen.
